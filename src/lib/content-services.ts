@@ -532,6 +532,12 @@ servicePages.push(
     h1: "BS3621 Locks in Peckham, Southwark, London SE15",
     kind: "service",
     serviceName: "BS3621 locks Peckham",
+    image: {
+      src: "/images/bs3621-mortice-lock.webp",
+      alt: "BS3621 mortice lock fitted to a white front door, with the key in the cylinder",
+      width: 382,
+      height: 510,
+    },
     intro: [
       "A BS3621 lock is a five-lever mortice lock made to British Standard 3621 — the standard most often named for timber front doors. Lucky Locks fits BS3621 locks in Peckham, Southwark, London SE15, on the timber front doors of Victorian terraces and other homes across the area. Call 07984 547185.",
       "If you have been told you need a BS3621 lock — by an insurer, a letting agent, or a surveyor — this page explains what the standard means and what fitting one involves, in plain language.",

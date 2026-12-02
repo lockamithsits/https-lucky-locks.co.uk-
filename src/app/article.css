@@ -68,8 +68,9 @@
 }
 .prose-article .page-image img {
   display: block;
-  width: 100%;
+  max-width: 100%;
   height: auto;
+  margin: 0 auto;
 }
 .prose-article ul {
   margin-top: 0.75rem;
