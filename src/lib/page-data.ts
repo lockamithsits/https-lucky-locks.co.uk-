@@ -1,0 +1,46 @@
+export type Faq = { q: string; a: string };
+export type LinkItem = { href: string; anchor: string };
+export type Section = {
+  h: string;
+  p: string[];
+  list?: string[];
+  id?: string;
+  links?: LinkItem[];
+};
+
+export type PageKind =
+  | "home"
+  | "service"
+  | "area"
+  | "hub"
+  | "about"
+  | "contact"
+  | "faq"
+  | "prices"
+  | "reviews"
+  | "legal";
+
+export type PageData = {
+  path: string;
+  title: string;
+  meta: string;
+  h1: string;
+  kind: PageKind;
+  intro: string[];
+  sections: Section[];
+  faqs: Faq[];
+  /** Contextual in-body links shown as a "Related" line. */
+  related: LinkItem[];
+  /** Links grid (services grid on home, service list on hubs). */
+  linkGrid?: LinkItem[];
+  /** Review indices (into REVIEWS) shown as a teaser. */
+  reviewTeaser?: number[];
+  /** Show the town-level Peckham map embed. */
+  map?: boolean;
+  /** Service name for the Service schema node. */
+  serviceName?: string;
+  /** Area name for the Service schema node on area pages. */
+  areaName?: string;
+  /** Breadcrumb trail (label, href) after Home. */
+  crumbs: LinkItem[];
+};
