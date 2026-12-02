@@ -100,8 +100,8 @@ def main():
     check("no lucky-locks.co.uk refs (old domain)", "lucky-locks.co.uk" not in "".join(pages.values()))
     check("no apex locksmithpeckham.co.uk refs (www is canonical)", not re.search(r"(?<!www\.)locksmithpeckham\.co\.uk", "".join(pages.values())))
     check("GSC meta present (www.locksmithpeckham.co.uk)", all('content="QfUn6DjJ_V8JZUYGAPDHyTPyVvzmvs5zxBdFtVjAJqY"' in h for h in pages.values()))
-    check("GTM-K5K2DLQS present on every page", all("googletagmanager.com/gtm.js?id=GTM-K5K2DLQS" in h for h in pages.values()))
-    check("no old GTM-5K8MTG5X (lucky-locks.co.uk)", "GTM-5K8MTG5X" not in "".join(pages.values()))
+    check("GTM-M5D3HD7X present on every page", all("googletagmanager.com/gtm.js?id=GTM-M5D3HD7X" in h for h in pages.values()))
+    check("no old GTM-5K8MTG5X / GTM-K5K2DLQS", "GTM-5K8MTG5X" not in "".join(pages.values()) and "GTM-K5K2DLQS" not in "".join(pages.values()))
     check("GSC html file present", os.path.exists(os.path.join(OUT, "googleb7d79ba7b0fa42b4.html")) and open(os.path.join(OUT, "googleb7d79ba7b0fa42b4.html")).read().strip() == "google-site-verification: googleb7d79ba7b0fa42b4.html")
 
     # --- FAQ byte-match ---

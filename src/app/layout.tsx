@@ -7,10 +7,11 @@ import "./globals.css";
 import "./article.css";
 
 // GSC verification (meta + googleb7d79ba7b0fa42b4.html, Peckham property
-// file) and GTM container GTM-K5K2DLQS for www.locksmithpeckham.co.uk,
-// owner-supplied. Site moved here from lucky-locks.co.uk 2026-12-02;
-// the old values (GSC k-FtyncRN_VwdCH8duXek_qIbDl-gwnFfnoO3e-I_68,
-// GTM-5K8MTG5X) are retired and must NOT be reintroduced.
+// file) and GTM container GTM-M5D3HD7X for www.locksmithpeckham.co.uk,
+// owner-supplied 2026-12-02 (pasted tag, install manually). Site moved here
+// from lucky-locks.co.uk 2026-12-02; the old values (GSC
+// k-FtyncRN_VwdCH8duXek_qIbDl-gwnFfnoO3e-I_68, GTM-5K8MTG5X,
+// GTM-K5K2DLQS) are retired and must NOT be reintroduced.
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.domain),
@@ -46,7 +47,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en-GB">
       <head>
-        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K5K2DLQS"></script>
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-M5D3HD7X"></script>
         <script
           dangerouslySetInnerHTML={{
             __html: `window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date());`,

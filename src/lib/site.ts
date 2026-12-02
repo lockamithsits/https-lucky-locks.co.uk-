@@ -18,11 +18,12 @@ export const SITE = {
 // NOTE: canonical domain moved 2026-12-02 from lucky-locks.co.uk to
 // www.locksmithpeckham.co.uk on the owner's word. The live GSC verification
 // meta (QfUn6DjJ_V8JZUYGAPDHyTPyVvzmvs5zxBdFtVjAJqY, verification file
-// googleb7d79ba7b0fa42b4.html) and GTM container (GTM-K5K2DLQS) are the
+// googleb7d79ba7b0fa42b4.html) and GTM container (GTM-M5D3HD7X) are the
 // Peckham property's values (owner-supplied, previously v1's) and live in
 // src/app/layout.tsx. The retired lucky-locks.co.uk values (GSC meta
-// k-FtyncRN_VwdCH8duXek_qIbDl-gwnFfnoO3e-I_68, GTM-5K8MTG5X) must NOT
-// be reintroduced. These constants are unused; do not reintroduce values here.
+// k-FtyncRN_VwdCH8duXek_qIbDl-gwnFfnoO3e-I_68, GTM-5K8MTG5X,
+// GTM-K5K2DLQS) must NOT be reintroduced. These constants are unused; do not
+// reintroduce values here.
 export const GSC_META: string | null = null;
 export const GTM_ID: string | null = null;
 
