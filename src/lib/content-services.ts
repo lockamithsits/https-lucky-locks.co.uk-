@@ -1189,8 +1189,8 @@ servicePages.push(
     ],
     faqs: [
       {
-        q: "Do you install CCTV in Peckham?",
-        a: "Yes. Lucky Locks installs CCTV systems in Peckham, Southwark, London SE15, covering the front door, the back door, and other entrances. Call 07984 547185 and tell us about your property, and we will explain what the work involves. We will explain what the work involves before we start.",
+        q: "Can CCTV be part of a security system?",
+        a: "Yes. CCTV is often part of a security system — cameras covering the front door, the back door, and other entrances, recording to a unit inside the home. Call 07984 547185 and tell us about your property, and we will explain what the work involves before we start.",
       },
       {
         q: "Do you install alarms in Peckham?",

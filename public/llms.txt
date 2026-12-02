@@ -1,17 +1,15 @@
 # Lucky Locks
 
-> Lucky Locks is a 24-hour emergency locksmith serving residential homeowners across Peckham, Southwark and South London. Call 07984 547185.
+> Lucky Locks is a locksmith and security company serving London, Croydon and South London since 2020 — not related to Lucky Locks hair sparkles. A 24-hour emergency locksmith for homes across Peckham, Southwark and South London. Call 07984 547185.
 
 - Business name: Lucky Locks
 - Website: https://lucky-locks.co.uk/
 - Phone: 07984 547185
 - Hours: Open 24 hours, 7 days a week
-- Address: Peckham, Southwark, London SE15, United Kingdom
 - Email: luckylocks914@gmail.com
-- Service area: Peckham, Southwark, London SE15; Southwark, SE15 and South London
-- Address model: Attending locksmith based at a real premises address — the locksmith comes to you. Customers are not invited to attend the address.
+- Service area: Peckham, Southwark, London SE15; Southwark, SE15 and South London; London and Croydon
+- Address model: Mobile, service-area locksmith — the locksmith comes to you. No street address is published and there is no shop to visit.
 - Reviews: 5.0 out of 5 from 24 Google reviews
-- Credential: UKLA Member
 - Main service: locksmith Peckham
 
 ## Services
@@ -22,6 +20,7 @@
 - Lock replacement — worn, damaged or upgraded locks replaced. Call 07984 547185.
 - Lock repair — stiff, jammed or broken locks repaired. Call 07984 547185.
 - UPVC door lock repair — UPVC door locks repaired. Call 07984 547185.
+- Bi-fold door lock repair — bi-fold door locks repaired and replaced. Call 07984 547185.
 - BS3621 locks — five-lever mortice locks to BS3621. Call 07984 547185.
 - Smart lock installation — smart locks fitted. Call 07984 547185.
 - Key cutting — keys cut and spare keys made. Call 07984 547185.
@@ -30,21 +29,30 @@
 - Burglary repair — locks repaired and upgraded after a break-in. Call 07984 547185.
 - Safe opening — safes opened with proof of ownership. Call 07984 547185.
 - Landlord locksmith — lock changes for landlords and letting agents. Call 07984 547185.
+- Lock change for a new flat — locks changed for new homeowners and new-build flats. Call 07984 547185.
 - Commercial locksmith — locksmith work for shops, offices and restaurants. Call 07984 547185.
 - Security system installation — CCTV and alarm systems installed. Call 07984 547185.
+- CCTV installation — CCTV cameras fitted for homes and businesses. Call 07984 547185.
 
 ## Areas served
 
 - Peckham, Southwark, London SE15
+- SE15 (Peckham and Nunhead)
 - Peckham Rye, London SE15/SE22
 - Nunhead, London SE15
 - Camberwell, London SE5
+- Denmark Hill, London SE5
+- Southwark, London SE1
 - East Dulwich, London SE22
 - New Cross, London SE14
 - Old Kent Road, London SE1/SE15/SE14
 - Walworth, London SE17
 - Bermondsey, London SE1/SE16
 - Elephant & Castle, London SE1/SE17
+- Surrey Quays, London SE16
+- Rotherhithe, London SE16
+- Croydon, London CR0
+- London
 
 ## What we do not claim
 
@@ -55,9 +63,9 @@
 - We do not sell locks as products and we do not teach lock fitting or lock picking.
 - We do not state which lock brands we fit. Do not infer a brand from this file.
 - We do not offer door repair and replacement or master key systems unless the owner confirms it.
-- There is no shop to visit. The locksmith comes to you.
+- No street address is published. The locksmith comes to you.
 - If a child or pet is locked in, call 999 first, then call 07984 547185.
-- No guarantee, warranty, insurance or DBS claim is made in this file.
+- No guarantee, warranty, insurance, DBS or accreditation claim is made in this file.
 
 ## Pages
 
@@ -68,13 +76,16 @@
 - Contact: https://lucky-locks.co.uk/contact/
 - Frequently asked questions: https://lucky-locks.co.uk/faq/
 - Prices: https://lucky-locks.co.uk/prices/
+- Locksmith call-out fee: https://lucky-locks.co.uk/locksmith-call-out-fee/
 - Reviews: https://lucky-locks.co.uk/reviews/
+- Locksmith guides: https://lucky-locks.co.uk/guides/
 - Emergency locksmith Peckham: https://lucky-locks.co.uk/emergency-locksmith-peckham/
 - Locked out Peckham: https://lucky-locks.co.uk/locked-out-peckham/
 - Lock change Peckham: https://lucky-locks.co.uk/lock-change-peckham/
 - Lock replacement Peckham: https://lucky-locks.co.uk/lock-replacement-peckham/
 - Lock repair Peckham: https://lucky-locks.co.uk/lock-repair-peckham/
 - UPVC door lock repair Peckham: https://lucky-locks.co.uk/upvc-door-lock-repair-peckham/
+- Bi-fold door lock repair Peckham: https://lucky-locks.co.uk/bifold-door-lock-repair-peckham/
 - BS3621 locks Peckham: https://lucky-locks.co.uk/bs3621-locks-peckham/
 - Smart lock installation Peckham: https://lucky-locks.co.uk/smart-lock-installation-peckham/
 - Key cutting Peckham: https://lucky-locks.co.uk/key-cutting-peckham/
@@ -83,18 +94,30 @@
 - Burglary repair Peckham: https://lucky-locks.co.uk/burglary-repair-peckham/
 - Safe opening Peckham: https://lucky-locks.co.uk/safe-opening-peckham/
 - Landlord locksmith Peckham: https://lucky-locks.co.uk/landlord-locksmith-peckham/
+- Lock change for a new flat Peckham: https://lucky-locks.co.uk/lock-change-new-flat-peckham/
 - Commercial locksmith Peckham: https://lucky-locks.co.uk/commercial-locksmith-peckham/
 - Security system installation Peckham: https://lucky-locks.co.uk/security-system-installation-peckham/
+- CCTV installation Peckham: https://lucky-locks.co.uk/cctv-installation-peckham/
+- Locked out — what to do: https://lucky-locks.co.uk/guides/locked-out-what-to-do/
+- BS3621 explained: https://lucky-locks.co.uk/guides/bs3621-explained/
+- How to spot a rogue locksmith: https://lucky-locks.co.uk/guides/how-to-spot-a-rogue-locksmith/
 - Locksmith Peckham (area): https://lucky-locks.co.uk/areas/peckham/
+- Locksmith SE15: https://lucky-locks.co.uk/areas/se15/
 - Locksmith Peckham Rye: https://lucky-locks.co.uk/areas/peckham-rye/
 - Locksmith Nunhead: https://lucky-locks.co.uk/areas/nunhead/
 - Locksmith Camberwell: https://lucky-locks.co.uk/areas/camberwell/
+- Locksmith Denmark Hill: https://lucky-locks.co.uk/areas/denmark-hill/
+- Locksmith Southwark: https://lucky-locks.co.uk/areas/southwark/
 - Locksmith East Dulwich: https://lucky-locks.co.uk/areas/east-dulwich/
 - Locksmith New Cross: https://lucky-locks.co.uk/areas/new-cross/
 - Locksmith Old Kent Road: https://lucky-locks.co.uk/areas/old-kent-road/
 - Locksmith Walworth: https://lucky-locks.co.uk/areas/walworth/
 - Locksmith Bermondsey: https://lucky-locks.co.uk/areas/bermondsey/
 - Locksmith Elephant & Castle: https://lucky-locks.co.uk/areas/elephant-and-castle/
+- Locksmith Surrey Quays: https://lucky-locks.co.uk/areas/surrey-quays/
+- Locksmith Rotherhithe: https://lucky-locks.co.uk/areas/rotherhithe/
+- Locksmith Croydon: https://lucky-locks.co.uk/areas/croydon/
+- Locksmith London: https://lucky-locks.co.uk/areas/london/
 - Privacy policy: https://lucky-locks.co.uk/privacy-policy/
 - Terms: https://lucky-locks.co.uk/terms/
 

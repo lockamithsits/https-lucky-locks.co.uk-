@@ -18,6 +18,7 @@ export type PageKind =
   | "faq"
   | "prices"
   | "reviews"
+  | "guide"
   | "legal";
 
 export type PageData = {

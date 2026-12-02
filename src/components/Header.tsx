@@ -12,6 +12,7 @@ const NAV = [
   { href: "/reviews/", anchor: "Reviews" },
   { href: "/faq/", anchor: "FAQ" },
   { href: "/prices/", anchor: "Prices" },
+  { href: "/guides/", anchor: "Guides" },
 ];
 
 function Dropdown({

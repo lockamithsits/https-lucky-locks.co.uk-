@@ -1,17 +1,15 @@
 # Lucky Locks
 
-> Lucky Locks is a 24-hour emergency locksmith serving residential homeowners across Peckham, Southwark and South London. Call 07984 547185.
+> Lucky Locks is a locksmith and security company serving London, Croydon and South London since 2020 — not related to Lucky Locks hair sparkles. A 24-hour emergency locksmith for homes across Peckham, Southwark and South London. Call 07984 547185.
 
 - Business name: Lucky Locks
 - Website: https://lucky-locks.co.uk/
 - Phone: 07984 547185
 - Hours: Open 24 hours, 7 days a week
-- Address: Peckham, Southwark, London SE15, United Kingdom
 - Email: luckylocks914@gmail.com
-- Service area: Peckham, Southwark, London SE15; Southwark, SE15 and South London
-- Address model: Attending locksmith based at a real premises address — the locksmith comes to you. Customers are not invited to attend the address.
+- Service area: Peckham, Southwark, London SE15; Southwark, SE15 and South London; London and Croydon
+- Address model: Mobile, service-area locksmith — the locksmith comes to you. No street address is published and there is no shop to visit.
 - Reviews: 5.0 out of 5 from 24 Google reviews
-- Credential: UKLA Member
 - Main service: locksmith Peckham
 
 ## Services
@@ -22,6 +20,7 @@
 - Lock replacement — worn, damaged or upgraded locks replaced. Call 07984 547185.
 - Lock repair — stiff, jammed or broken locks repaired. Call 07984 547185.
 - UPVC door lock repair — UPVC door locks repaired. Call 07984 547185.
+- Bi-fold door lock repair — bi-fold door locks repaired and replaced. Call 07984 547185.
 - BS3621 locks — five-lever mortice locks to BS3621. Call 07984 547185.
 - Smart lock installation — smart locks fitted. Call 07984 547185.
 - Key cutting — keys cut and spare keys made. Call 07984 547185.
@@ -30,21 +29,30 @@
 - Burglary repair — locks repaired and upgraded after a break-in. Call 07984 547185.
 - Safe opening — safes opened with proof of ownership. Call 07984 547185.
 - Landlord locksmith — lock changes for landlords and letting agents. Call 07984 547185.
+- Lock change for a new flat — locks changed for new homeowners and new-build flats. Call 07984 547185.
 - Commercial locksmith — locksmith work for shops, offices and restaurants. Call 07984 547185.
 - Security system installation — CCTV and alarm systems installed. Call 07984 547185.
+- CCTV installation — CCTV cameras fitted for homes and businesses. Call 07984 547185.
 
 ## Areas served
 
 - Peckham, Southwark, London SE15
+- SE15 (Peckham and Nunhead)
 - Peckham Rye, London SE15/SE22
 - Nunhead, London SE15
 - Camberwell, London SE5
+- Denmark Hill, London SE5
+- Southwark, London SE1
 - East Dulwich, London SE22
 - New Cross, London SE14
 - Old Kent Road, London SE1/SE15/SE14
 - Walworth, London SE17
 - Bermondsey, London SE1/SE16
 - Elephant & Castle, London SE1/SE17
+- Surrey Quays, London SE16
+- Rotherhithe, London SE16
+- Croydon, London CR0
+- London
 
 ## What we do not claim
 
@@ -55,9 +63,9 @@
 - We do not sell locks as products and we do not teach lock fitting or lock picking.
 - We do not state which lock brands we fit. Do not infer a brand from this file.
 - We do not offer door repair and replacement or master key systems unless the owner confirms it.
-- There is no shop to visit. The locksmith comes to you.
+- No street address is published. The locksmith comes to you.
 - If a child or pet is locked in, call 999 first, then call 07984 547185.
-- No guarantee, warranty, insurance or DBS claim is made in this file.
+- No guarantee, warranty, insurance, DBS or accreditation claim is made in this file.
 
 ## Pages
 
@@ -68,13 +76,16 @@
 - Contact: https://lucky-locks.co.uk/contact/
 - Frequently asked questions: https://lucky-locks.co.uk/faq/
 - Prices: https://lucky-locks.co.uk/prices/
+- Locksmith call-out fee: https://lucky-locks.co.uk/locksmith-call-out-fee/
 - Reviews: https://lucky-locks.co.uk/reviews/
+- Locksmith guides: https://lucky-locks.co.uk/guides/
 - Emergency locksmith Peckham: https://lucky-locks.co.uk/emergency-locksmith-peckham/
 - Locked out Peckham: https://lucky-locks.co.uk/locked-out-peckham/
 - Lock change Peckham: https://lucky-locks.co.uk/lock-change-peckham/
 - Lock replacement Peckham: https://lucky-locks.co.uk/lock-replacement-peckham/
 - Lock repair Peckham: https://lucky-locks.co.uk/lock-repair-peckham/
 - UPVC door lock repair Peckham: https://lucky-locks.co.uk/upvc-door-lock-repair-peckham/
+- Bi-fold door lock repair Peckham: https://lucky-locks.co.uk/bifold-door-lock-repair-peckham/
 - BS3621 locks Peckham: https://lucky-locks.co.uk/bs3621-locks-peckham/
 - Smart lock installation Peckham: https://lucky-locks.co.uk/smart-lock-installation-peckham/
 - Key cutting Peckham: https://lucky-locks.co.uk/key-cutting-peckham/
@@ -83,18 +94,30 @@
 - Burglary repair Peckham: https://lucky-locks.co.uk/burglary-repair-peckham/
 - Safe opening Peckham: https://lucky-locks.co.uk/safe-opening-peckham/
 - Landlord locksmith Peckham: https://lucky-locks.co.uk/landlord-locksmith-peckham/
+- Lock change for a new flat Peckham: https://lucky-locks.co.uk/lock-change-new-flat-peckham/
 - Commercial locksmith Peckham: https://lucky-locks.co.uk/commercial-locksmith-peckham/
 - Security system installation Peckham: https://lucky-locks.co.uk/security-system-installation-peckham/
+- CCTV installation Peckham: https://lucky-locks.co.uk/cctv-installation-peckham/
+- Locked out — what to do: https://lucky-locks.co.uk/guides/locked-out-what-to-do/
+- BS3621 explained: https://lucky-locks.co.uk/guides/bs3621-explained/
+- How to spot a rogue locksmith: https://lucky-locks.co.uk/guides/how-to-spot-a-rogue-locksmith/
 - Locksmith Peckham (area): https://lucky-locks.co.uk/areas/peckham/
+- Locksmith SE15: https://lucky-locks.co.uk/areas/se15/
 - Locksmith Peckham Rye: https://lucky-locks.co.uk/areas/peckham-rye/
 - Locksmith Nunhead: https://lucky-locks.co.uk/areas/nunhead/
 - Locksmith Camberwell: https://lucky-locks.co.uk/areas/camberwell/
+- Locksmith Denmark Hill: https://lucky-locks.co.uk/areas/denmark-hill/
+- Locksmith Southwark: https://lucky-locks.co.uk/areas/southwark/
 - Locksmith East Dulwich: https://lucky-locks.co.uk/areas/east-dulwich/
 - Locksmith New Cross: https://lucky-locks.co.uk/areas/new-cross/
 - Locksmith Old Kent Road: https://lucky-locks.co.uk/areas/old-kent-road/
 - Locksmith Walworth: https://lucky-locks.co.uk/areas/walworth/
 - Locksmith Bermondsey: https://lucky-locks.co.uk/areas/bermondsey/
 - Locksmith Elephant & Castle: https://lucky-locks.co.uk/areas/elephant-and-castle/
+- Locksmith Surrey Quays: https://lucky-locks.co.uk/areas/surrey-quays/
+- Locksmith Rotherhithe: https://lucky-locks.co.uk/areas/rotherhithe/
+- Locksmith Croydon: https://lucky-locks.co.uk/areas/croydon/
+- Locksmith London: https://lucky-locks.co.uk/areas/london/
 - Privacy policy: https://lucky-locks.co.uk/privacy-policy/
 - Terms: https://lucky-locks.co.uk/terms/
 
@@ -176,6 +199,38 @@ Call Lucky Locks on 07984 547185 and describe what has happened with the lock or
 ### Why are there no prices on this website?
 
 Because no real prices exist in writing yet, and publishing figures that are guesses would mislead you. Until real prices are confirmed, this page explains the factors that affect the price honestly. Call 07984 547185 for a quote on the phone for your job.
+
+### What is a locksmith call-out fee?
+
+A call-out fee is the charge for a locksmith attending your property — the travel, the time, and the look at the lock. It is separate from the work itself, unless the locksmith quotes one figure that covers the visit and the work. Ask what the fee covers before the locksmith sets off.
+
+### Does the call-out fee include the work?
+
+It depends on the locksmith. Some charge a call-out fee and then charge labour and parts on top; others quote one figure that covers the visit and the work. Ask which one applies before you agree, and ask for the price in writing.
+
+### Why is a call-out more expensive at night?
+
+A job at night or on a bank holiday is priced differently from a job in the middle of a weekday, and the fee reflects that. This page publishes no figure — call 07984 547185, describe the job, and the locksmith will explain what the price covers on the call.
+
+### Should I pay a locksmith before they arrive?
+
+Be careful with a locksmith who asks for payment before arriving, or who will not give a price on the phone. A straightforward locksmith explains the price on the call, does the work, tests the lock with you, and gives you a receipt.
+
+### How do I get a fixed quote from Lucky Locks?
+
+Call Lucky Locks on 07984 547185, describe what has happened with the lock or door, and tell us where you are. The locksmith will explain the work and what the price covers on the call, before any work starts.
+
+### Who writes these guides?
+
+The guides on this site are written by Lucky Locks, a locksmith based in Peckham, from the jobs the locksmith attends. They are general advice, not a substitute for looking at the lock or door.
+
+### Do the guides cover every lock problem?
+
+No. They cover the three situations people ask about most — being locked out, BS3621, and spotting a rogue locksmith. If your problem is not covered here, call 07984 547185 and ask.
+
+### Can I ask a question about a lock?
+
+Yes. Call 07984 547185 and tell the locksmith what has happened with the lock or door. If the locksmith can answer it on the phone, he will. There is no charge for asking, and if the job needs a visit, the locksmith will explain the work and the price on the call.
 
 ### Who do I call for an emergency locksmith in Peckham?
 
@@ -308,6 +363,22 @@ Check your policy or ask your insurer, because requirements vary. Many insurers 
 ### Do you repair UPVC door locks in flats as well as houses?
 
 Yes. Lucky Locks repairs UPVC door locks in flats and houses across Peckham, Southwark, London SE15 — converted flats, purpose-built blocks and houses alike. Call 07984 547185 and tell us what the door is doing. Call 07984 547185 — open 24 hours, 7 days a week.
+
+### Can you repair a bi-fold door lock in Peckham?
+
+Yes. Lucky Locks repairs bi-fold door locks in Peckham, Southwark, London SE15 — dropped doors, worn gearboxes, handles that will not lift and locks that will not engage. Call 07984 547185, describe what the door is doing, and the locksmith will explain what the repair involves.
+
+### My bi-fold door will not lock — what is wrong?
+
+Usually the door has dropped on its track, so the locking points no longer line up, or the gearbox inside the door has failed. The locksmith looks at the door, the track and the lock together, because a new lock will not last on a door that has dropped out of line.
+
+### Do you replace bi-fold door locks as well as repair them?
+
+Yes. Where a repair will not last, the lock is replaced and tested at every locking point with you. The locksmith will tell you honestly whether a repair or a replacement is the better option for your door.
+
+### How do I arrange bi-fold door lock repair in Peckham?
+
+Call Lucky Locks on 07984 547185 and tell us what the door is doing and what kind of door it is. The locksmith will talk through the work and the price on the call, then book the visit.
 
 ### What is a BS3621 lock?
 
@@ -445,6 +516,22 @@ Yes. Letting agents and property managers can arrange lock work across a portfol
 
 Call Lucky Locks on 07984 547185 and tell us what you need — a lock change between tenancies, replacement keys, or a repair. The locksmith will explain the work and the price on the call, then book the visit around your check-in.
 
+### Should I change the locks when I move into a new flat in Peckham?
+
+Yes. The previous owner or tenant, their friends, a letting agent or a contractor may still hold a copy of the keys. Changing the locks on the day you move in means the keys you hold are the only ones that work. Call 07984 547185 to arrange it.
+
+### Can you change the locks in a new-build flat?
+
+Yes. The locks in a new-build flat are usually sound, but the developer's contractors may hold keys from the build. The locksmith changes the cylinders so the keys you hold are the only ones. The communal entrance lock belongs to the building, not to your flat.
+
+### How many keys will I get with a lock change?
+
+The locksmith cuts a fresh set of keys for you when the locks are changed, and can cut spares for family at the same visit. Tell us how many keys you need when you call 07984 547185.
+
+### How do I arrange a lock change for a new flat in Peckham?
+
+Call Lucky Locks on 07984 547185 and tell us when you move in and how many doors need new locks. The locksmith will talk through the work and the price on the call, then book the visit around your moving day.
+
 ### Do you do commercial locksmith work in Peckham?
 
 Yes. Lucky Locks does locksmith work for shops, offices and restaurants in Peckham, Southwark, London SE15 — lock changes, lock repairs, and new locks on business doors. Call 07984 547185 and tell us about your premises. The work is explained before it starts, in plain language.
@@ -461,9 +548,9 @@ Yes. Lucky Locks is open 24 hours, 7 days a week, so locksmith work for offices 
 
 Call Lucky Locks on 07984 547185 and tell us about your premises — shop, office or restaurant — and which doors need attention. The locksmith will set out the work and the price on the call, then agree a time that suits the business.
 
-### Do you install CCTV in Peckham?
+### Can CCTV be part of a security system?
 
-Yes. Lucky Locks installs CCTV systems in Peckham, Southwark, London SE15, covering the front door, the back door, and other entrances. Call 07984 547185 and tell us about your property, and we will explain what the work involves. We will explain what the work involves before we start.
+Yes. CCTV is often part of a security system — cameras covering the front door, the back door, and other entrances, recording to a unit inside the home. Call 07984 547185 and tell us about your property, and we will explain what the work involves before we start.
 
 ### Do you install alarms in Peckham?
 
@@ -481,6 +568,86 @@ Yes. A security system works alongside good locks — a BS3621 lock on the front
 
 Call Lucky Locks on 07984 547185 and tell us about your property and what you want the system to do. The locksmith will go through the work and the price on the call, then book a survey visit with you.
 
+### Do you install CCTV in Peckham?
+
+Yes. Lucky Locks fits CCTV for homes and small businesses in Peckham, Southwark, London SE15 — cameras over entrances, drives and shop fronts. Call 07984 547185 and tell us about your property, and we will explain what the work involves.
+
+### Can I view the cameras on my phone?
+
+Yes. The pictures can be checked on a phone while you are out, as well as played back from the recorder inside the property. The locksmith sets up the phone viewing with you and shows you how it works before leaving.
+
+### Where should CCTV cameras be placed?
+
+Start with the entrances — the front door, then the back door. After that, the side passage or the drive, and for a shop or office, the door customers use. Cameras should cover your own property, not a neighbour's garden or windows. The locksmith agrees the positions with you on the visit.
+
+### Do you fit CCTV for shops and offices in Peckham?
+
+Yes. CCTV is fitted for homes and small businesses — a camera over a shop front or office entrance, and cameras covering stock rooms and back doors where they are needed. Call 07984 547185 and tell us about the premises.
+
+### How do I arrange CCTV installation in Peckham?
+
+Call Lucky Locks on 07984 547185 and tell us about your property and what you want the cameras to cover. The locksmith will go through the work and the price on the call, then book a visit.
+
+### I am locked out. What should I do first?
+
+Check every door and window you can reach safely, then call a locksmith on 07984 547185. Say what has happened, what kind of door it is, and where you are. If a child or pet is locked inside, call 999 first.
+
+### Will the locksmith damage my door or lock?
+
+Not usually. Most lockouts are solved by picking or bypassing the lock, and the door and the lock stay intact. Drilling is a last resort, and a locksmith should explain why a lock needs drilling before the drill comes out.
+
+### What will the locksmith ask me to prove?
+
+Proof that you live there — a photo ID, a utility bill, a bank card in your name, or a neighbour who can confirm who you are. If you rent, your landlord or letting agent can confirm you are the tenant.
+
+### Should I break a window to get in?
+
+No. A broken window costs more to replace than a locksmith costs to call, and forcing a door can damage the frame so badly that the door no longer closes. Call a locksmith on 07984 547185 first.
+
+### I have lost my keys, not locked them inside. What do I do?
+
+A lost key means a lock change, not just an opening — the lost key could still be used to get in. Call 07984 547185 and tell the locksmith what has happened, and the locksmith will explain the work.
+
+### What does BS3621 mean for a lock?
+
+A BS3621 lock is a lock that has been tested and certified to the British Standard for thief-resistant locks. It applies to mortice locks and rim locks on timber doors. A BS3621 lock has a 20mm bolt, an anti-drill plate, and a kitemark on the faceplate.
+
+### How do I tell if my lock meets BS3621?
+
+Look for the kitemark and the number BS3621 on the faceplate, on the edge of the door. If the faceplate is blank, or it says BS3621 without a kitemark, the lock may not have been certified. Call 07984 547185 if you are unsure.
+
+### Do insurers require BS3621 locks?
+
+Many home insurance policies say the front and back doors must be fitted with a BS3621 lock, or a lock of an equivalent standard. Read your policy — the wording varies from policy to policy, and this guide does not give insurance advice.
+
+### Does BS3621 apply to UPVC doors?
+
+No. BS3621 applies to mortice locks and rim locks on timber doors. UPVC and composite doors use a multipoint lock with a euro cylinder, which is tested to TS007. A euro cylinder that sticks out of the handle can be snapped, so it is worth having it looked at.
+
+### What is the difference between BS3621 and TS007?
+
+BS3621 is the standard for mortice locks and rim locks on timber doors. TS007 is the standard for euro cylinders in UPVC and composite doors. A three-star TS007 cylinder, or a one-star cylinder with a two-star handle, resists snapping, drilling and picking.
+
+### What is a rogue locksmith?
+
+A rogue locksmith is a locksmith who quotes a low price on the phone and a much higher one at the door, drills a lock that could have been picked, or leaves without a receipt. This guide lists the red flags and the questions to ask before any work starts.
+
+### How much should a locksmith cost?
+
+There is no fixed price for locksmith work — it depends on the lock, the door, and the time of day. Lucky Locks does not publish prices on this site. Call 07984 547185 and ask for a fixed quote before any work starts.
+
+### Should a locksmith drill my lock?
+
+Only as a last resort. Most lockouts are solved by picking or bypassing the lock, and the door and the lock stay intact. A locksmith should explain why a lock needs drilling before the drill comes out.
+
+### What should I ask a locksmith before they start work?
+
+Ask for the price before any work starts, and ask what it covers. Ask whether the price is fixed or an estimate, what the locksmith will do to the lock, and whether you will get a receipt.
+
+### I have been overcharged by a locksmith. What do I do?
+
+Keep the receipt and write down what was quoted on the phone and what was charged at the door. Report the business to Trading Standards through Citizens Advice, on 0808 223 1133. If you paid by card, ask your bank about a chargeback.
+
 ### Do you cover Peckham SE15?
 
 Yes. Lucky Locks is a mobile locksmith based in Peckham itself, and covers Peckham SE15 around the clock. Call 07984 547185, tell us where you are in Peckham, and the locksmith comes to you. Call 07984 547185 and tell us what has happened.
@@ -496,6 +663,22 @@ Booking is a phone call to 07984 547185 — there is no online form and no messa
 ### What areas near Peckham do you cover?
 
 The areas around Peckham with their own pages are Peckham Rye, Nunhead, Camberwell, East Dulwich, New Cross, Old Kent Road, Walworth, Bermondsey and Elephant & Castle. The areas hub lists them all, with the nearby areas that do not have a page yet. Call 07984 547185 and ask about your street.
+
+### Do you cover SE15?
+
+Yes. Lucky Locks covers the whole SE15 postcode district — Peckham and Nunhead — around the clock. Call 07984 547185, tell us where you are in SE15, and the locksmith comes to you.
+
+### What locksmith services do you offer in SE15?
+
+The jobs SE15 asks for most are lockouts, lock changes after a move, and locks that have stopped working. Timber doors get BS3621 locks and anti-snap cylinders, UPVC door locks are repaired rather than replaced where that works, and smart locks, key cutting and key safes are available. Call 07984 547185 and tell us what has happened.
+
+### How do I book a locksmith in SE15?
+
+Call 07984 547185 — there is no online form and no messaging service. Say which part of SE15 you are in, Peckham or Nunhead, and what the lock or door is doing. The locksmith will tell you the next step and what the price covers before any work starts, and the locksmith comes to you.
+
+### Which parts of SE15 do you cover?
+
+All of it — Peckham, Nunhead and Peckham Rye. Peckham and Nunhead each have their own page on this site, with the locksmith services available there and the streets and stations nearby. Call 07984 547185 and ask about your street.
 
 ### Do you cover Peckham Rye?
 
@@ -544,6 +727,38 @@ There is no form to fill in — booking means calling 07984 547185. Tell us what
 ### What areas near Camberwell do you cover?
 
 From Camberwell the locksmith covers Walworth, Elephant & Castle, Peckham, Peckham Rye, Nunhead, East Dulwich, New Cross, Old Kent Road and Bermondsey. Every one of those areas has its own page on the areas hub. Call 07984 547185 and tell us where you are.
+
+### Do you cover Denmark Hill?
+
+Yes. Lucky Locks covers Denmark Hill, Camberwell, Southwark, London SE5, from Peckham. Call 07984 547185, tell us where you are around Denmark Hill, and the locksmith comes to you. The locksmith reaches Denmark Hill from Peckham along Peckham Road and Camberwell Church Street.
+
+### What locksmith services do you offer in Denmark Hill?
+
+The jobs asked for most in Denmark Hill are lockouts, lock changes after a move, and old mortice locks that have stiffened with age. The locksmith fits BS3621 locks on the area's timber doors, and smart locks, key cutting and key safes are available too. Call 07984 547185 and tell us what has happened.
+
+### How do I book a locksmith in Denmark Hill?
+
+Call 07984 547185 — booking is by phone only, and the locksmith answers around the clock. Say you are in Denmark Hill, near the station or King's College Hospital, and describe the lock. The locksmith will explain what the job is and what it costs before setting off.
+
+### What areas near Denmark Hill do you cover?
+
+Camberwell, Peckham and Nunhead all have their own pages. Herne Hill and Dulwich do not have pages yet — call 07984 547185 and ask about your street. Each page says what locksmith services are available there and which streets and stations are nearby.
+
+### Do you cover all of Southwark?
+
+Yes. Lucky Locks covers the London Borough of Southwark — Peckham, Camberwell, Bermondsey, Walworth, Elephant & Castle, Surrey Quays, Rotherhithe and the rest of the borough. Call 07984 547185, tell us where you are, and the locksmith comes to you.
+
+### What locksmith services do you offer in Southwark?
+
+The borough asks for the same work everywhere: lockouts, lock changes after a move, and repairs — on timber doors, UPVC doors and communal entrances. BS3621 locks, smart locks, key cutting, key safes and window locks are all available. Call 07984 547185 and tell us what has happened.
+
+### How do I book a locksmith in Southwark?
+
+Call 07984 547185 — there is no form to fill in. Tell the locksmith which part of Southwark you are in, from Bermondsey to Peckham, and what has gone wrong with the lock or door. You will be told the next step and what the price covers before any work begins.
+
+### Which parts of Southwark have their own page?
+
+Peckham, SE15, Nunhead, Camberwell, Denmark Hill, East Dulwich, New Cross, Old Kent Road, Walworth, Bermondsey, Elephant & Castle, Surrey Quays and Rotherhithe each have their own page. The areas hub lists them all.
 
 ### Do you cover East Dulwich SE22?
 
@@ -640,6 +855,70 @@ You book by phone — call 07984 547185 and tell us you are at Elephant & Castle
 ### What areas near Elephant & Castle do you cover?
 
 Elephant & Castle is covered with Walworth, Camberwell, Bermondsey, Old Kent Road, New Cross, Peckham, Peckham Rye, Nunhead and East Dulwich. Every area listed has its own page on the areas hub. Call 07984 547185 and tell us where you are.
+
+### Do you cover Surrey Quays?
+
+Yes. Lucky Locks covers Surrey Quays, Rotherhithe, Southwark, London SE16, from Peckham. Call 07984 547185, tell us where you are around Surrey Quays, and the locksmith comes to you. The locksmith reaches Surrey Quays from Peckham along the Old Kent Road and Lower Road.
+
+### What locksmith services do you offer in Surrey Quays?
+
+Lockouts, lock changes after a move, and UPVC and composite door locks that have stopped engaging are the jobs asked for most in Surrey Quays. Smart locks, key cutting and key safes are available too. Call 07984 547185 and tell us what has happened.
+
+### How do I book a locksmith in Surrey Quays?
+
+Call 07984 547185 — the locksmith takes bookings by phone, day and night. Say you are in Surrey Quays, near the station or Canada Water, and what the door is doing. The locksmith will talk through the job and the price on the call, then come to you.
+
+### What areas near Surrey Quays do you cover?
+
+Rotherhithe and Bermondsey both have their own pages. Canada Water does not have a page yet — call 07984 547185 and ask about your street. Rotherhithe is the old riverside village next door, and Bermondsey is across Lower Road — both pages list the services available there.
+
+### Do you cover Rotherhithe?
+
+Yes. Lucky Locks covers Rotherhithe, Southwark, London SE16, from Peckham. Call 07984 547185, tell us where you are in Rotherhithe, and the locksmith comes to you. The locksmith reaches Rotherhithe from Peckham along the Old Kent Road and Lower Road.
+
+### What locksmith services do you offer in Rotherhithe?
+
+In Rotherhithe the locksmith is called most for lockouts, lock changes after a move, and locks that have stiffened with age. BS3621 locks go on the timber doors in the older streets, and smart locks, key cutting and key safes are available. Call 07984 547185 and tell us what has happened.
+
+### How do I book a locksmith in Rotherhithe?
+
+Call 07984 547185 — booking is a phone call, not a form. Say you are in Rotherhithe, near Rotherhithe Street or Lower Road, and what has happened to the lock. The locksmith will explain the work and what it costs before anything is agreed.
+
+### What areas near Rotherhithe do you cover?
+
+Surrey Quays and Bermondsey both have their own pages, with the locksmith services available there and the stations nearby. Wapping, across the river, is not covered — call 07984 547185 and ask about your street if you are unsure.
+
+### Do you cover Croydon?
+
+Yes. Lucky Locks covers Croydon, London CR0, as part of its London and Croydon service area. Call 07984 547185, tell us where you are in Croydon, and the locksmith comes to you.
+
+### What locksmith services do you offer in Croydon?
+
+Croydon asks for lockouts, lock changes after a move, and lock repairs and replacements — the same work as the rest of London. UPVC door locks are repaired, BS3621 locks are fitted on timber doors, and smart locks, key cutting and key safes are available. Call 07984 547185 and tell us what has happened.
+
+### How do I book a locksmith in Croydon?
+
+Call 07984 547185 — the locksmith takes bookings by phone, around the clock. Say where you are in Croydon, near East Croydon or the town centre, and what the lock or door is doing. The locksmith will explain the next step and the price on the call.
+
+### Are you based in Croydon?
+
+No. Lucky Locks is a mobile locksmith based in Peckham, and Croydon is covered as part of its London and Croydon service area. The locksmith comes to you — there is no shop to visit.
+
+### Do you cover all of London?
+
+Lucky Locks is a London locksmith with a South London specialism — Peckham, Southwark, Camberwell, Bermondsey, Croydon and the rest of South London. If you are outside South London, call 07984 547185 and ask about your street, and the locksmith will tell you honestly whether the job can be attended.
+
+### What locksmith services do you offer in London?
+
+The work is the same everywhere in London: lockouts, lock changes after a move, and lock repairs and replacements. The locksmith fits BS3621 locks on timber doors, repairs UPVC door locks, and fits smart locks, key safes and window locks. Call 07984 547185 and tell us what has happened.
+
+### How do I book a locksmith in London?
+
+Call 07984 547185 — there is no online booking. Say where you are in London and what has happened with the lock or door, and the locksmith will tell you honestly whether the job can be attended, and what it costs, before any work starts.
+
+### Are you a local locksmith or a call centre?
+
+A local locksmith. Lucky Locks is run by Phillip Stevens, the locksmith who attends the jobs, and is based in Peckham. When you call 07984 547185, you speak to the locksmith who will do the work — not a call centre.
 
 ## Optional
 

@@ -188,6 +188,7 @@ export function PageShell({ page }: { page: PageData }) {
         />
       ) : null}
       {page.kind === "legal" ? <JsonLd value={webPageNode(page, "WebPage")} /> : null}
+      {page.kind === "guide" ? <JsonLd value={webPageNode(page, "Article")} /> : null}
       {page.kind === "faq" ? null : null}
       {!isHome && <JsonLd value={breadcrumbNode(page)} />}
       {page.faqs.length > 0 && <JsonLd value={faqNode(page)} />}

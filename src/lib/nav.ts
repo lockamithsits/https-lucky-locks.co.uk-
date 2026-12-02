@@ -16,6 +16,7 @@ export const SERVICES: ServiceEntry[] = [
   { slug: "lock-replacement-peckham", name: "Lock Replacement", menu: "Lock Replacement", footer: "Lock replacement", home: "Lock replacement in Peckham", hub: "Lock replacement" },
   { slug: "lock-repair-peckham", name: "Lock Repair", menu: "Lock Repair", footer: "Lock repair", home: "Lock repair in Peckham", hub: "Lock repair" },
   { slug: "upvc-door-lock-repair-peckham", name: "UPVC Door Lock Repair", menu: "UPVC Door Lock Repair", footer: "UPVC door lock repair", home: "UPVC door lock repair", hub: "UPVC door lock repair" },
+  { slug: "bifold-door-lock-repair-peckham", name: "Bi-Fold Door Lock Repair", menu: "Bi-Fold Door Lock Repair", footer: "Bi-fold door lock repair", home: "Bi-fold door lock repair", hub: "Bi-fold door lock repair" },
   { slug: "bs3621-locks-peckham", name: "BS3621 Locks", menu: "BS3621 Locks", footer: "BS3621 lock upgrade", home: "BS3621 lock upgrade", hub: "BS3621 locks" },
   { slug: "smart-lock-installation-peckham", name: "Smart Lock Installation", menu: "Smart Lock Installation", footer: "Smart lock fitting", home: "Smart lock installation", hub: "Smart lock installation" },
   { slug: "key-cutting-peckham", name: "Key Cutting", menu: "Key Cutting", footer: "Key cutting", home: "Key cutting in Peckham", hub: "Key cutting" },
@@ -24,8 +25,10 @@ export const SERVICES: ServiceEntry[] = [
   { slug: "burglary-repair-peckham", name: "Burglary Repair", menu: "Burglary Repair", footer: "Burglary repair", home: "Burglary repair", hub: "Burglary repair" },
   { slug: "safe-opening-peckham", name: "Safe Opening", menu: "Safe Opening", footer: "Safe opening", home: "Safe opening", hub: "Safe opening" },
   { slug: "landlord-locksmith-peckham", name: "Landlord Locksmith", menu: "Landlord Locksmith", footer: "Landlord locksmith", home: "Landlord locksmith", hub: "Landlord locksmith" },
+  { slug: "lock-change-new-flat-peckham", name: "Lock Change for a New Flat", menu: "New Flat Lock Change", footer: "Lock change for a new flat", home: "Lock change for a new flat", hub: "Lock change for a new flat" },
   { slug: "commercial-locksmith-peckham", name: "Commercial Locksmith", menu: "Commercial Locksmith", footer: "Commercial locksmith", home: "Commercial locksmith", hub: "Commercial locksmith" },
   { slug: "security-system-installation-peckham", name: "Security System Installation", menu: "Security System Installation", footer: "Security systems", home: "Security system installation", hub: "Security system installation" },
+  { slug: "cctv-installation-peckham", name: "CCTV Installation", menu: "CCTV Installation", footer: "CCTV installation", home: "CCTV installation", hub: "CCTV installation" },
 ];
 
 export type AreaEntry = {
@@ -37,15 +40,22 @@ export type AreaEntry = {
 
 export const AREAS: AreaEntry[] = [
   { slug: "peckham", name: "Peckham", district: "SE15", districts: "SE15" },
+  { slug: "se15", name: "SE15", district: "SE15", districts: "SE15" },
   { slug: "peckham-rye", name: "Peckham Rye", district: "SE15", districts: "SE15, SE22" },
   { slug: "nunhead", name: "Nunhead", district: "SE15", districts: "SE15" },
   { slug: "camberwell", name: "Camberwell", district: "SE5", districts: "SE5" },
+  { slug: "denmark-hill", name: "Denmark Hill", district: "SE5", districts: "SE5" },
+  { slug: "southwark", name: "Southwark", district: "SE1", districts: "SE1, SE15, SE16, SE17, SE5" },
   { slug: "east-dulwich", name: "East Dulwich", district: "SE22", districts: "SE22" },
   { slug: "new-cross", name: "New Cross", district: "SE14", districts: "SE14" },
   { slug: "old-kent-road", name: "Old Kent Road", district: "SE15", districts: "SE1, SE15, SE14" },
   { slug: "walworth", name: "Walworth", district: "SE17", districts: "SE17" },
   { slug: "bermondsey", name: "Bermondsey", district: "SE16", districts: "SE1, SE16" },
   { slug: "elephant-and-castle", name: "Elephant & Castle", district: "SE1", districts: "SE1, SE17" },
+  { slug: "surrey-quays", name: "Surrey Quays", district: "SE16", districts: "SE16" },
+  { slug: "rotherhithe", name: "Rotherhithe", district: "SE16", districts: "SE16" },
+  { slug: "croydon", name: "Croydon", district: "CR0", districts: "CR0" },
+  { slug: "london", name: "London", district: "London", districts: "London" },
 ];
 
 export const serviceHref = (slug: string) => `/${slug}/`;
@@ -95,9 +105,6 @@ export const TIER2_AREAS = [
   "Deptford",
   "Lewisham",
   "Catford",
-  "Surrey Quays",
-  "Rotherhithe",
   "Loughborough Junction",
-  "Denmark Hill",
   "Goose Green",
 ];

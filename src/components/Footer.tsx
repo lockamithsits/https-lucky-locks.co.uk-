@@ -8,6 +8,8 @@ const COMPANY = [
   { href: "/reviews/", anchor: "Reviews of Lucky Locks" },
   { href: "/faq/", anchor: "Frequently asked questions" },
   { href: "/prices/", anchor: "What affects locksmith prices" },
+  { href: "/locksmith-call-out-fee/", anchor: "Locksmith call-out fee" },
+  { href: "/guides/", anchor: "Locksmith guides" },
   { href: "/privacy-policy/", anchor: "Privacy Policy" },
   { href: "/terms/", anchor: "Terms and Conditions" },
 ];

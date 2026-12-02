@@ -8,7 +8,7 @@ export const areaPages: PageData[] = [
   {
     path: "/areas/peckham/",
     title: "Locksmith Peckham SE15 | Lucky Locks | 07984 547185",
-    meta: "Locksmith in Peckham SE15, Southwark, London — 24-hour emergency locksmith in Peckham. Call Lucky Locks on 07984 547185, open 24 hours.",
+    meta: "Locksmith in Peckham SE15, Southwark, London — 24-hour emergency locksmith in Peckham. Call Lucky Locks on 07984 547185, open 24 hours. We come to you.",
     h1: "Locksmith in Peckham SE15, Southwark, London",
     kind: "area",
     areaName: "Peckham",
@@ -86,7 +86,7 @@ export const areaPages: PageData[] = [
   {
     path: "/areas/peckham-rye/",
     title: "Locksmith Peckham Rye | Lucky Locks | 07984 547185",
-    meta: "Locksmith in Peckham Rye, Southwark, London SE15 — 24-hour emergency locksmith in Peckham. Call Lucky Locks on 07984 547185 today.",
+    meta: "Locksmith in Peckham Rye, Southwark, London SE15 — 24-hour emergency locksmith in Peckham. Call Lucky Locks on 07984 547185 today. Open 24 hours.",
     h1: "Locksmith in Peckham Rye, Peckham, Southwark, London SE15",
     kind: "area",
     areaName: "Peckham Rye",
@@ -163,7 +163,7 @@ export const areaPages: PageData[] = [
   {
     path: "/areas/nunhead/",
     title: "Locksmith Nunhead, Peckham | Lucky Locks | 07984 547185",
-    meta: "Locksmith in Nunhead, Peckham, Southwark, London SE15 — 24-hour emergency locksmith in Peckham. Call Lucky Locks on 07984 547185 today.",
+    meta: "Locksmith in Nunhead, Peckham, Southwark, London SE15 — 24-hour emergency locksmith in Peckham. Call Lucky Locks on 07984 547185 today. We come to you.",
     h1: "Locksmith in Nunhead, Peckham, Southwark, London SE15",
     kind: "area",
     areaName: "Nunhead",
@@ -255,7 +255,7 @@ export const areaPages: PageData[] = [
   {
     path: "/areas/camberwell/",
     title: "Locksmith Camberwell, SE5 | Lucky Locks | 07984 547185",
-    meta: "Locksmith in Camberwell, Southwark, London SE5 — 24-hour emergency locksmith based in Peckham. Call Lucky Locks on 07984 547185 today.",
+    meta: "Locksmith in Camberwell, Southwark, London SE5 — 24-hour emergency locksmith based in Peckham. Call Lucky Locks on 07984 547185 today. Open 24 hours.",
     h1: "Locksmith in Camberwell, Peckham, Southwark, London SE5",
     kind: "area",
     areaName: "Camberwell",
@@ -332,7 +332,7 @@ export const areaPages: PageData[] = [
   {
     path: "/areas/east-dulwich/",
     title: "Locksmith East Dulwich | Lucky Locks | 07984 547185",
-    meta: "Locksmith in East Dulwich, Southwark, London SE22 — 24-hour emergency locksmith based in Peckham. Call Lucky Locks on 07984 547185.",
+    meta: "Locksmith in East Dulwich, Southwark, London SE22 — 24-hour emergency locksmith based in Peckham. Call Lucky Locks on 07984 547185. Open 24 hours.",
     h1: "Locksmith in East Dulwich, Peckham, Southwark, London SE22",
     kind: "area",
     areaName: "East Dulwich",
@@ -412,7 +412,7 @@ areaPages.push(
   {
     path: "/areas/new-cross/",
     title: "Locksmith New Cross, SE14 | Lucky Locks | 07984 547185",
-    meta: "Locksmith in New Cross, Southwark, London SE14 — 24-hour emergency locksmith based in Peckham. Call Lucky Locks on 07984 547185 today.",
+    meta: "Locksmith in New Cross, Southwark, London SE14 — 24-hour emergency locksmith based in Peckham. Call Lucky Locks on 07984 547185 today. We come to you.",
     h1: "Locksmith in New Cross, Peckham, Southwark, London SE14",
     kind: "area",
     areaName: "New Cross",
@@ -489,7 +489,7 @@ areaPages.push(
   {
     path: "/areas/old-kent-road/",
     title: "Locksmith Old Kent Road | Lucky Locks | 07984 547185",
-    meta: "Locksmith on Old Kent Road, Southwark, London SE15 — 24-hour emergency locksmith based in Peckham. Call Lucky Locks on 07984 547185.",
+    meta: "Locksmith on Old Kent Road, Southwark, London SE15 — 24-hour emergency locksmith based in Peckham. Call Lucky Locks on 07984 547185. Open 24 hours.",
     h1: "Locksmith on Old Kent Road, Peckham, Southwark, London SE15",
     kind: "area",
     areaName: "Old Kent Road",
@@ -566,7 +566,7 @@ areaPages.push(
   {
     path: "/areas/walworth/",
     title: "Locksmith Walworth, SE17 | Lucky Locks | 07984 547185",
-    meta: "Locksmith in Walworth, Southwark, London SE17 — 24-hour emergency locksmith based in Peckham. Call Lucky Locks on 07984 547185 today.",
+    meta: "Locksmith in Walworth, Southwark, London SE17 — 24-hour emergency locksmith based in Peckham. Call Lucky Locks on 07984 547185 today. We come to you.",
     h1: "Locksmith in Walworth, Peckham, Southwark, London SE17",
     kind: "area",
     areaName: "Walworth",
@@ -643,7 +643,7 @@ areaPages.push(
   {
     path: "/areas/bermondsey/",
     title: "Locksmith Bermondsey, SE16 | Lucky Locks | 07984 547185",
-    meta: "Locksmith in Bermondsey, Southwark, London SE16 — 24-hour emergency locksmith based in Peckham. Call Lucky Locks on 07984 547185 today.",
+    meta: "Locksmith in Bermondsey, Southwark, London SE16 — 24-hour emergency locksmith based in Peckham. Call Lucky Locks on 07984 547185 today. Open 24 hours.",
     h1: "Locksmith in Bermondsey, Peckham, Southwark, London SE16",
     kind: "area",
     areaName: "Bermondsey",
@@ -726,7 +726,7 @@ areaPages.push(
   {
     path: "/areas/elephant-and-castle/",
     title: "Locksmith Elephant & Castle | Lucky Locks | 07984 547185",
-    meta: "Locksmith in Elephant & Castle, Southwark, London SE1 — 24-hour emergency locksmith based in Peckham. Call Lucky Locks on 07984 547185.",
+    meta: "Locksmith in Elephant & Castle, Southwark, London SE1 — 24-hour emergency locksmith based in Peckham. Call Lucky Locks on 07984 547185. We come to you.",
     h1: "Locksmith in Elephant & Castle, Peckham, Southwark, London SE1",
     kind: "area",
     areaName: "Elephant & Castle",

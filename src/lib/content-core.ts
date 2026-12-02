@@ -7,7 +7,7 @@ const CALL = "Call 07984 547185";
 export const homePage: PageData = {
   path: "/",
   title: "Locksmith Peckham, Southwark | Lucky Locks | 07984 547185",
-  meta: "Locksmith in Peckham, Southwark, London SE15 — Lucky Locks is a 24-hour emergency locksmith in Peckham. Call us on 07984 547185 today.",
+  meta: "Locksmith in Peckham, Southwark, London SE15 — Lucky Locks is a 24-hour emergency locksmith in Peckham. Call us on 07984 547185 today. We come to you.",
   h1: "Locksmith in Peckham, Southwark, London SE15",
   kind: "home",
   intro: [
@@ -54,6 +54,50 @@ export const homePage: PageData = {
         "These are real Google reviews of Lucky Locks. Read all 24 Google reviews on our reviews page.",
       ],
       links: [{ href: "/reviews/", anchor: "Read all 24 Google reviews" }],
+    },
+    {
+      h: "Locksmith guides",
+      p: [
+        "Plain advice about locks, doors and keys, written by the locksmith who attends the jobs — what to do when you are locked out, what BS3621 means, and how to tell a real locksmith from a rogue one.",
+      ],
+      links: [
+        { href: "/guides/locked-out-what-to-do/", anchor: "Locked out — what to do" },
+        { href: "/guides/bs3621-explained/", anchor: "BS3621 locks, explained" },
+        { href: "/guides/how-to-spot-a-rogue-locksmith/", anchor: "How to spot a rogue locksmith" },
+      ],
+    },
+    {
+      h: "Locksmith guides",
+      p: [
+        "Plain advice about locks, doors and keys, written by the locksmith who attends the jobs — what to do when you are locked out, what BS3621 means, and how to tell a real locksmith from a rogue one.",
+      ],
+      links: [
+        { href: "/guides/locked-out-what-to-do/", anchor: "Locked out — what to do" },
+        { href: "/guides/bs3621-explained/", anchor: "BS3621 locks, explained" },
+        { href: "/guides/how-to-spot-a-rogue-locksmith/", anchor: "How to spot a rogue locksmith" },
+      ],
+    },
+    {
+      h: "Locksmith guides",
+      p: [
+        "Plain advice about locks, doors and keys, written by the locksmith who attends the jobs — what to do when you are locked out, what BS3621 means, and how to tell a real locksmith from a rogue one.",
+      ],
+      links: [
+        { href: "/guides/locked-out-what-to-do/", anchor: "Locked out — what to do" },
+        { href: "/guides/bs3621-explained/", anchor: "BS3621 locks, explained" },
+        { href: "/guides/how-to-spot-a-rogue-locksmith/", anchor: "How to spot a rogue locksmith" },
+      ],
+    },
+    {
+      h: "Locksmith guides",
+      p: [
+        "Plain advice about locks, doors and keys, written by the locksmith who attends the jobs — what to do when you are locked out, what BS3621 means, and how to tell a real locksmith from a rogue one.",
+      ],
+      links: [
+        { href: "/guides/locked-out-what-to-do/", anchor: "Locked out — what to do" },
+        { href: "/guides/bs3621-explained/", anchor: "BS3621 locks, explained" },
+        { href: "/guides/how-to-spot-a-rogue-locksmith/", anchor: "How to spot a rogue locksmith" },
+      ],
     },
     {
       h: "Contact Lucky Locks",
@@ -116,7 +160,7 @@ export const servicesHub: PageData = {
     {
       h: "All locksmith services",
       p: [
-        "Sixteen services, all carried out by Lucky Locks for homes and businesses in Peckham and South East London. If your job is not listed here, call 07984 547185 and ask — do not assume it is offered.",
+        "Nineteen services, all carried out by Lucky Locks for homes and businesses in Peckham and South East London. If your job is not listed here, call 07984 547185 and ask — do not assume it is offered.",
       ],
       links: HUB_SERVICES,
     },
@@ -156,7 +200,7 @@ export const servicesHub: PageData = {
 export const areasHub: PageData = {
   path: "/areas/",
   title: "Locksmith in Peckham, Southwark | Lucky Locks, SE15",
-  meta: "Locksmith in Peckham, Southwark, London SE15 and nearby South East London areas. Call Lucky Locks on 07984 547185 today.",
+  meta: "Locksmith in Peckham, Southwark, London SE15 and nearby South East London areas. Call Lucky Locks on 07984 547185 today. Open 24 hours, 7 days a week.",
   h1: "Areas We Cover Around Peckham, Southwark, London SE15",
   kind: "hub",
   intro: [
@@ -167,7 +211,7 @@ export const areasHub: PageData = {
     {
       h: "Areas with their own page",
       p: [
-        "Ten areas around Peckham, each with its own page covering the locksmith services available there, the postcode district, and the streets and stations nearby.",
+        "Seventeen areas around Peckham, each with its own page covering the locksmith services available there, the postcode district, and the streets and stations nearby.",
       ],
       links: HUB_AREAS,
     },
@@ -180,7 +224,7 @@ export const areasHub: PageData = {
     {
       h: "Postcode districts",
       p: [
-        "The areas above fall across the SE15, SE5, SE22, SE14, SE1, SE16 and SE17 postcode districts. No street address is published on this site. No full postcode is published for any customer address on this site.",
+        "The areas above fall across the SE15, SE5, SE22, SE14, SE1, SE16, SE17 and CR0 postcode districts. No street address is published on this site. No full postcode is published for any customer address on this site.",
       ],
     },
     {
@@ -203,7 +247,7 @@ export const areasHub: PageData = {
 export const aboutPage: PageData = {
   path: "/about/",
   title: "About Lucky Locks | Locksmith in Peckham, Southwark",
-  meta: "About Lucky Locks — a 24-hour emergency locksmith serving Peckham and South London. Call 07984 547185 today.",
+  meta: "About Lucky Locks — a 24-hour emergency locksmith serving Peckham and South London. Call 07984 547185 today. Locksmith since 2020, based in Peckham.",
   h1: "About Lucky Locks",
   kind: "about",
   intro: [
@@ -238,7 +282,7 @@ export const aboutPage: PageData = {
     {
       h: "Services",
       p: [
-        "Sixteen locksmith services are offered. For homes: emergency lockouts, lock changes, lock repairs, UPVC door locks, BS3621 locks, smart locks, key cutting, key safes and window locks. For landlords and businesses: burglary repairs, safe opening, landlord and commercial work, and security system installation.",
+        "Nineteen locksmith services are offered. For homes: emergency lockouts, lock changes, lock repairs, UPVC door locks, bi-fold door locks, BS3621 locks, smart locks, key cutting, key safes and window locks. For landlords and businesses: burglary repairs, safe opening, landlord and commercial work, lock changes for new flats, CCTV and security system installation.",
       ],
       links: HUB_SERVICES,
     },
@@ -262,7 +306,7 @@ export const aboutPage: PageData = {
 export const contactPage: PageData = {
   path: "/contact/",
   title: "Contact Lucky Locks in Peckham | Call 07984 547185",
-  meta: "Contact Lucky Locks in Peckham, Southwark, London SE15 — call Lucky Locks on 07984 547185, open 24 hours, based in Peckham.",
+  meta: "Contact Lucky Locks in Peckham, Southwark, London SE15 — call Lucky Locks on 07984 547185, open 24 hours, based in Peckham. Call any time, day or night.",
   h1: "Contact Lucky Locks",
   kind: "contact",
   intro: [
@@ -273,7 +317,7 @@ export const contactPage: PageData = {
     {
       h: "Phone first",
       p: [
-        "Phone 07984 547185 any time — day or night, 7 days a week. Describe the problem and tell us where you are, and we will tell you the next step and what the price covers. Email luckylocks914@gmail.com is the other contact channel; the phone is the fastest way to reach us for an emergency.",
+        "Phone 07984 547185 any time — day or night, 7 days a week. Describe the problem and tell us where you are, and we will tell you the next step and what the price covers. Email luckylocks914@gmail.com is the other contact channel; for an emergency, call the phone number.",
       ],
     },
     {
@@ -285,7 +329,7 @@ export const contactPage: PageData = {
     {
       h: "Service area map",
       p: [
-        "The map below is a town-level map of Peckham, South East London — the area Lucky Locks serves, showing the area served, not a single address.",
+        "The map below is a town-level map of Peckham, South East London — the area Lucky Locks serves. It shows the area, not a single address.",
       ],
     },
     {
@@ -417,6 +461,13 @@ export const pricesPage: PageData = {
       p: [
         "Say what has happened with the lock or door, tell us where you are, and the locksmith will explain exactly what the price covers on the call before any work starts. We will explain what we have done in plain language and test the lock with you before we leave.",
       ],
+    },
+    {
+      h: "The call-out fee, explained",
+      p: [
+        "A call-out fee is what you pay for a locksmith to come to you. What it covers, and the questions to ask before a locksmith sets off, are explained on the call-out fee page. No figure is published anywhere on this site, because no figure exists in writing yet.",
+      ],
+      links: [{ href: "/locksmith-call-out-fee/", anchor: "Locksmith call-out fee explained" }],
     },
     {
       h: "Services whose prices vary most",
