@@ -1,28 +1,28 @@
 export const SITE = {
   name: "Lucky Locks",
-  domain: "https://locksmithpeckham.co.uk",
+  domain: "https://lucky-locks.co.uk",
   phoneDisplay: "07984 547185",
   phoneHref: "tel:+447984547185",
   phoneIntl: "+447984547185",
   email: "luckylocks914@gmail.com",
-  addressShort: "65 Glengall Rd, London SE15 6RU",
-  addressFull: "65 Glengall Rd, London SE15 6RU, United Kingdom",
+  // No street address is published: Lucky Locks is a mobile, service-area
+  // locksmith. The Yell listing's 65 Glengall Rd address is UNCONFIRMED.
   hours: "Open 24 hours",
   tagline:
-    "Your trusted local locksmith in Southwark, SE15 and South London. Over 4 years of reliable service to residential homeowners.",
+    "Your trusted local locksmith in Southwark, SE15 and South London. Locksmith since 2020, serving residential homeowners.",
   summary:
-    "Lucky Locks is a 24-hour emergency locksmith at 65 Glengall Rd, London SE15 6RU, serving residential homeowners across Peckham, Southwark and South London. Call 07984 547185.",
+    "Lucky Locks is a locksmith and security company serving London, Croydon and South London since 2020 — not related to Lucky Locks hair sparkles. A 24-hour emergency locksmith for homes across Peckham, Southwark and South London. Call 07984 547185.",
   areaLong: "Peckham, Southwark, London SE15",
 } as const;
 
-// GSC verification — owner-supplied 2026-11-09 (meta + HTML file, both baked).
-export const GSC_META = "QfUn6DjJ_V8JZUYGAPDHyTPyVvzmvs5zxBdFtVjAJqY";
+// NOTE: v1 baked a GSC verification meta + GTM container (GTM-K5K2DLQS) that
+// were supplied for locksmithpeckham.co.uk. They are domain-specific and do
+// NOT belong to lucky-locks.co.uk, so they are deliberately omitted here.
+// Owner to supply the lucky-locks.co.uk GSC verification + GTM container.
+export const GSC_META: string | null = null;
+export const GTM_ID: string | null = null;
 
-// GTM container — owner-supplied 2026-11-09, "Install manually".
-// No GA4 measurement ID supplied — nothing hardcoded; GA4 config is GTM-console work (owner-side).
-export const GTM_ID = "GTM-K5K2DLQS";
-
-export const GBP_SHARE_URL = "https://share.google/ulml5EDThvpSP32NG";
+export const GBP_SHARE_URL = "https://share.google/nJyhxhXTWh4zHPGd0";
 export const INSTAGRAM_URL = "https://www.instagram.com/luckylock5/";
 export const YELL_URL = "https://www.yell.com/biz/lucky-locks-london-9918397/";
 export const MAP_EMBED_SRC =

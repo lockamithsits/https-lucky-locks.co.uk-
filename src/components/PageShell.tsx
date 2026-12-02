@@ -15,10 +15,10 @@ function JsonLd({ value }: { value: unknown }) {
 
 const TRUST_CHIPS = [
   "Open 24 hours",
-  "65 Glengall Rd, London SE15 6RU",
+  "Mobile locksmith — we come to you",
   "Peckham, Southwark, London SE15",
   "Call 07984 547185",
-  "UKLA Member",
+  "Locksmith since 2020",
   "5.0★ / 24 Google reviews",
 ];
 
@@ -138,7 +138,7 @@ export function PageShell({ page }: { page: PageData }) {
             />
           </div>
           <p>
-            Lucky Locks, 65 Glengall Rd, London SE15 6RU — phone{" "}
+            Lucky Locks — mobile locksmith in Peckham, South East London — phone{" "}
             <a href={SITE.phoneHref}>07984 547185</a>, open 24 hours.
           </p>
         </div>

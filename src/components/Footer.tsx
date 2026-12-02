@@ -74,8 +74,8 @@ export function Footer() {
         </div>
         <div>
           <h2 className="text-base font-bold text-white">Lucky Locks</h2>
-          <address className="mt-3 text-[15px] not-italic leading-relaxed">
-            65 Glengall Rd, London SE15 6RU, United Kingdom
+          <p className="mt-3 text-[15px] leading-relaxed">
+            Mobile locksmith — Peckham, Southwark, London SE15
             <br />
             Phone:{" "}
             <a href={SITE.phoneHref} data-cta-location="footer" className="font-bold text-white hover:underline">
@@ -88,8 +88,8 @@ export function Footer() {
               {SITE.email}
             </a>
             <br />
-            Locksmith in Peckham, Southwark, London SE15
-          </address>
+            No street address is published — the locksmith comes to you.
+          </p>
           <ul className="mt-4 space-y-1 text-[15px]">
             <li>
               <a href={INSTAGRAM_URL} target="_blank" rel="noopener" className="inline-block min-h-[44px] py-2 hover:underline">
@@ -112,7 +112,10 @@ export function Footer() {
       <div className="border-t border-slate-700">
         <div className="mx-auto max-w-6xl px-4 py-6 text-sm sm:px-6">
           <p>© 2026 Lucky Locks. Locksmith in Peckham, Southwark, London SE15.</p>
-          <p className="mt-2">UKLA Member</p>
+          <p className="mt-2">
+            Lucky Locks is a locksmith and security company serving London, Croydon and South London since 2020 — not
+            related to Lucky Locks hair sparkles.
+          </p>
           <p className="mt-2">{SITE.tagline}</p>
         </div>
       </div>

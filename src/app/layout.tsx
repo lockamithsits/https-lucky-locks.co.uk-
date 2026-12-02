@@ -1,19 +1,20 @@
 import type { Metadata, Viewport } from "next";
-import Script from "next/script";
-import { SITE, GSC_META, GTM_ID } from "@/lib/site";
+import { SITE } from "@/lib/site";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { MobileCtaBar } from "@/components/MobileCtaBar";
 import "./globals.css";
 import "./article.css";
 
+// NOTE: No GSC verification meta and no GTM container on this build.
+// v1's values belonged to locksmithpeckham.co.uk and are domain-specific.
+// Owner to supply the lucky-locks.co.uk GSC verification + GTM container.
+
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.domain),
-  // GSC verification — owner-supplied 2026-11-09 (meta + HTML file, both baked).
-  verification: { google: GSC_META },
   title: "Locksmith Peckham, Southwark | Lucky Locks | 07984 547185",
   description:
-    "Locksmith in Peckham, Southwark, London SE15 — Lucky Locks is a 24-hour emergency locksmith at 65 Glengall Rd. Call us on 07984 547185 today.",
+    "Locksmith in Peckham, Southwark, London SE15 — Lucky Locks is a 24-hour emergency locksmith in Peckham. Call us on 07984 547185 today.",
   openGraph: {
     siteName: SITE.name,
     type: "website",
@@ -40,30 +41,7 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en-GB">
-      <head>
-        {/* Google Tag Manager — owner-supplied container GTM-K5K2DLQS, "Install manually". */}
-        <Script
-          id="gtm-script"
-          strategy="beforeInteractive"
-          dangerouslySetInnerHTML={{
-            __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','${GTM_ID}');`,
-          }}
-        />
-      </head>
       <body>
-        {/* Google Tag Manager (noscript) */}
-        <noscript>
-          <iframe
-            src={`https://www.googletagmanager.com/ns.html?id=${GTM_ID}`}
-            height="0"
-            width="0"
-            style={{ display: "none", visibility: "hidden" }}
-          />
-        </noscript>
         <Header />
         <main id="main-content" className="mx-auto max-w-6xl px-4 pb-28 pt-6 sm:px-6 md:pb-12">
           {children}

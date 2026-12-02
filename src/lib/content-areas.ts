@@ -8,12 +8,12 @@ export const areaPages: PageData[] = [
   {
     path: "/areas/peckham/",
     title: "Locksmith Peckham SE15 | Lucky Locks | 07984 547185",
-    meta: "Locksmith in Peckham SE15, Southwark, London — 24-hour emergency locksmith based at 65 Glengall Rd. Call Lucky Locks on 07984 547185, open 24 hours.",
+    meta: "Locksmith in Peckham SE15, Southwark, London — 24-hour emergency locksmith in Peckham. Call Lucky Locks on 07984 547185, open 24 hours.",
     h1: "Locksmith in Peckham SE15, Southwark, London",
     kind: "area",
     areaName: "Peckham",
     intro: [
-      "Locksmith in Peckham SE15, Southwark, London — 24 hours, based at 65 Glengall Rd, London SE15 6RU. Call 07984 547185.",
+      "Locksmith in Peckham SE15, Southwark, London — 24 hours, based in Peckham. Call 07984 547185.",
       "Lucky Locks is the locksmith for Peckham itself: Rye Lane, Peckham High Street, Bellenden Road, Queens Road and the streets around Peckham Rye station. The business is based in Peckham, so the locksmith is already here.",
     ],
     sections: [
@@ -38,13 +38,13 @@ export const areaPages: PageData[] = [
       {
         h: "Getting to you from the Peckham base",
         p: [
-          "Lucky Locks is based at 65 Glengall Rd, London SE15 6RU — a short distance from Rye Lane and Peckham Rye station. The locksmith reaches homes across Peckham along Rye Lane, Peckham High Street and Queens Road, and comes to you rather than asking you to travel. Tell us where you are and the locksmith will explain what happens next.",
+          "Lucky Locks is based in Peckham — a short distance from Rye Lane and Peckham Rye station. The locksmith reaches homes across Peckham along Rye Lane, Peckham High Street and Queens Road, and comes to you rather than asking you to travel. Tell us where you are and the locksmith will explain what happens next.",
         ],
       },
       {
         h: "Postcode district SE15",
         p: [
-          "Peckham sits in the SE15 postcode district, which also covers Nunhead and parts of Peckham Rye. The business address itself is 65 Glengall Rd, London SE15 6RU. Customer postcodes are never published on this site.",
+          "Peckham sits in the SE15 postcode district, which also covers Nunhead and parts of Peckham Rye. No street address is published on this site. Customer postcodes are never published on this site.",
         ],
       },
       {
@@ -58,7 +58,7 @@ export const areaPages: PageData[] = [
     faqs: [
       {
         q: "Do you cover Peckham SE15?",
-        a: "Yes. Lucky Locks is based at 65 Glengall Rd, London SE15 6RU, in Peckham itself, and covers Peckham SE15 around the clock. Call 07984 547185, tell us where you are in Peckham, and the locksmith comes to you. Call 07984 547185 and tell us what has happened.",
+        a: "Yes. Lucky Locks is a mobile locksmith based in Peckham itself, and covers Peckham SE15 around the clock. Call 07984 547185, tell us where you are in Peckham, and the locksmith comes to you. Call 07984 547185 and tell us what has happened.",
       },
       {
         q: "What locksmith services do you offer in Peckham?",
@@ -86,12 +86,12 @@ export const areaPages: PageData[] = [
   {
     path: "/areas/peckham-rye/",
     title: "Locksmith Peckham Rye | Lucky Locks | 07984 547185",
-    meta: "Locksmith in Peckham Rye, Southwark, London SE15 — 24-hour emergency locksmith based at 65 Glengall Rd. Call Lucky Locks on 07984 547185 today.",
+    meta: "Locksmith in Peckham Rye, Southwark, London SE15 — 24-hour emergency locksmith in Peckham. Call Lucky Locks on 07984 547185 today.",
     h1: "Locksmith in Peckham Rye, Peckham, Southwark, London SE15",
     kind: "area",
     areaName: "Peckham Rye",
     intro: [
-      "Locksmith in Peckham Rye, Peckham, Southwark, London SE15 — 24 hours, based at 65 Glengall Rd, London SE15 6RU. Call 07984 547185.",
+      "Locksmith in Peckham Rye, Peckham, Southwark, London SE15 — 24 hours, based in Peckham. Call 07984 547185.",
       "Peckham Rye is the green, village end of Peckham: Peckham Rye Park and Peckham Rye Common, Goose Green, and the streets of Victorian and Edwardian terraces that run between them. The locksmith comes to you from the Peckham base, a short distance away.",
     ],
     sections: [
@@ -115,13 +115,13 @@ export const areaPages: PageData[] = [
       {
         h: "Reaching Peckham Rye from the base",
         p: [
-          "Lucky Locks is based at 65 Glengall Rd, London SE15 6RU, close to Peckham Rye station. The locksmith reaches Peckham Rye along Rye Lane and the streets around the Common, and comes to you. Tell us the street and what the lock is doing.",
+          "Lucky Locks is based in Peckham, close to Peckham Rye station. The locksmith reaches Peckham Rye along Rye Lane and the streets around the Common, and comes to you. Tell us the street and what the lock is doing.",
         ],
       },
       {
         h: "Postcode districts SE15 and SE22",
         p: [
-          "Peckham Rye falls across the SE15 and SE22 postcode districts — SE15 to the north, SE22 towards East Dulwich. The business address itself is 65 Glengall Rd, London SE15 6RU. Customer postcodes are never published on this site.",
+          "Peckham Rye falls across the SE15 and SE22 postcode districts — SE15 to the north, SE22 towards East Dulwich. No street address is published on this site. Customer postcodes are never published on this site.",
         ],
       },
       {
@@ -135,7 +135,7 @@ export const areaPages: PageData[] = [
     faqs: [
       {
         q: "Do you cover Peckham Rye?",
-        a: "Yes. Lucky Locks covers Peckham Rye, Peckham, Southwark, London SE15, from the base at 65 Glengall Rd, London SE15 6RU. Call 07984 547185, tell us where you are around Peckham Rye, and the locksmith comes to you. Tell us what has happened and where you are.",
+        a: "Yes. Lucky Locks covers Peckham Rye, Peckham, Southwark, London SE15, from the base in Peckham. Call 07984 547185, tell us where you are around Peckham Rye, and the locksmith comes to you. Tell us what has happened and where you are.",
       },
       {
         q: "What locksmith services do you offer in Peckham Rye?",
@@ -163,12 +163,12 @@ export const areaPages: PageData[] = [
   {
     path: "/areas/nunhead/",
     title: "Locksmith Nunhead, Peckham | Lucky Locks | 07984 547185",
-    meta: "Locksmith in Nunhead, Peckham, Southwark, London SE15 — 24-hour emergency locksmith based at 65 Glengall Rd. Call Lucky Locks on 07984 547185 today.",
+    meta: "Locksmith in Nunhead, Peckham, Southwark, London SE15 — 24-hour emergency locksmith in Peckham. Call Lucky Locks on 07984 547185 today.",
     h1: "Locksmith in Nunhead, Peckham, Southwark, London SE15",
     kind: "area",
     areaName: "Nunhead",
     intro: [
-      "Locksmith in Nunhead, Peckham, Southwark, London SE15 — 24 hours, based at 65 Glengall Rd, London SE15 6RU. Call 07984 547185.",
+      "Locksmith in Nunhead, Peckham, Southwark, London SE15 — 24 hours, based in Peckham. Call 07984 547185.",
       "If you are locked out in Nunhead, need a lock changed, or want your home made more secure, Lucky Locks is the locksmith Nunhead residents call. We work around Nunhead Green, Nunhead Lane, Ivydale Road and the streets near Nunhead station, and we are open 24 hours.",
     ],
     sections: [
@@ -193,7 +193,7 @@ export const areaPages: PageData[] = [
       {
         h: "Around Nunhead Green and the station",
         p: [
-          "Nunhead Green is the centre of the area — a small triangular green bordered by shops, eateries, pubs and a community centre, with the Old Nun's Head pub on the Green. Nunhead station, on Gibbon Road, is served by Southeastern and Thameslink trains, and the 52-acre Nunhead Cemetery — one of the Magnificent Seven Victorian cemeteries, consecrated in 1840 and now a Local Nature Reserve — sits at the heart of the neighbourhood. We are based a short distance away on Glengall Road in Peckham, SE15, so Nunhead is one of the areas we cover every day.",
+          "Nunhead Green is the centre of the area — a small triangular green bordered by shops, eateries, pubs and a community centre, with the Old Nun's Head pub on the Green. Nunhead station, on Gibbon Road, is served by Southeastern and Thameslink trains, and the 52-acre Nunhead Cemetery — one of the Magnificent Seven Victorian cemeteries, consecrated in 1840 and now a Local Nature Reserve — sits at the heart of the neighbourhood. We are based a short distance away in Peckham, SE15, so Nunhead is one of the areas we cover every day.",
         ],
       },
       {
@@ -213,7 +213,7 @@ export const areaPages: PageData[] = [
       {
         h: "Postcode district SE15",
         p: [
-          "Nunhead sits in the SE15 postcode district, the same district as Peckham itself. Nunhead is an inner-city suburb in the London Borough of Southwark, around four miles south-east of Charing Cross. The business address is 65 Glengall Rd, London SE15 6RU.",
+          "Nunhead sits in the SE15 postcode district, the same district as Peckham itself. Nunhead is an inner-city suburb in the London Borough of Southwark, around four miles south-east of Charing Cross. No street address is published on this site.",
         ],
       },
       {
@@ -227,7 +227,7 @@ export const areaPages: PageData[] = [
     faqs: [
       {
         q: "Are you a local locksmith in Nunhead?",
-        a: "Yes. We are based on Glengall Road in Peckham, SE15, a short distance from Nunhead, and Nunhead is one of the areas we cover every day. We work around Nunhead Green, Nunhead Lane, Ivydale Road and the streets near Nunhead station. Call 07984 547185 any time — we are open 24 hours.",
+        a: "Yes. We are based in Peckham, SE15, a short distance from Nunhead, and Nunhead is one of the areas we cover every day. We work around Nunhead Green, Nunhead Lane, Ivydale Road and the streets near Nunhead station. Call 07984 547185 any time — we are open 24 hours.",
       },
       {
         q: "I am locked out in Nunhead — what do I need?",
@@ -255,12 +255,12 @@ export const areaPages: PageData[] = [
   {
     path: "/areas/camberwell/",
     title: "Locksmith Camberwell, SE5 | Lucky Locks | 07984 547185",
-    meta: "Locksmith in Camberwell, Southwark, London SE5 — 24-hour emergency locksmith based at 65 Glengall Rd, Peckham. Call Lucky Locks on 07984 547185 today.",
+    meta: "Locksmith in Camberwell, Southwark, London SE5 — 24-hour emergency locksmith based in Peckham. Call Lucky Locks on 07984 547185 today.",
     h1: "Locksmith in Camberwell, Peckham, Southwark, London SE5",
     kind: "area",
     areaName: "Camberwell",
     intro: [
-      "Locksmith in Camberwell, Southwark, London SE5 — 24 hours, based at 65 Glengall Rd, Peckham. Call Lucky Locks on 07984 547185.",
+      "Locksmith in Camberwell, Southwark, London SE5 — 24 hours, based in Peckham. Call Lucky Locks on 07984 547185.",
       "Camberwell sits just west of Peckham, along Camberwell Church Street and the streets that run off it. Victorian terraces, converted flats and purpose-built blocks make up most of the housing, and the locksmith work here is the same honest mix as in Peckham itself.",
     ],
     sections: [
@@ -284,13 +284,13 @@ export const areaPages: PageData[] = [
       {
         h: "How the locksmith reaches Camberwell",
         p: [
-          "Lucky Locks is based at 65 Glengall Rd, London SE15 6RU, in Peckham, a short distance east of Camberwell. The locksmith reaches Camberwell along Peckham Road and Camberwell Church Street, and comes to you. Give us your street and a short description of the problem.",
+          "Lucky Locks is a mobile locksmith based in Peckham, a short distance east of Camberwell. The locksmith reaches Camberwell along Peckham Road and Camberwell Church Street, and comes to you. Give us your street and a short description of the problem.",
         ],
       },
       {
         h: "Postcode district SE5",
         p: [
-          "Camberwell sits in the SE5 postcode district. The business address itself is 65 Glengall Rd, London SE15 6RU. Customer postcodes are never published on this site.",
+          "Camberwell sits in the SE5 postcode district. No street address is published on this site. Customer postcodes are never published on this site.",
         ],
       },
       {
@@ -304,7 +304,7 @@ export const areaPages: PageData[] = [
     faqs: [
       {
         q: "Do you cover Camberwell SE5?",
-        a: "Yes. Lucky Locks covers Camberwell, Southwark, London SE5, from the base at 65 Glengall Rd, London SE15 6RU, in Peckham. Call 07984 547185, tell us where you are in Camberwell, and the locksmith comes to you. Call 07984 547185 — open 24 hours, 7 days a week.",
+        a: "Yes. Lucky Locks covers Camberwell, Southwark, London SE5, from Peckham. Call 07984 547185, tell us where you are in Camberwell, and the locksmith comes to you. Call 07984 547185 — open 24 hours, 7 days a week.",
       },
       {
         q: "What locksmith services do you offer in Camberwell?",
@@ -332,12 +332,12 @@ export const areaPages: PageData[] = [
   {
     path: "/areas/east-dulwich/",
     title: "Locksmith East Dulwich | Lucky Locks | 07984 547185",
-    meta: "Locksmith in East Dulwich, Southwark, London SE22 — 24-hour emergency locksmith based at 65 Glengall Rd, Peckham. Call Lucky Locks on 07984 547185.",
+    meta: "Locksmith in East Dulwich, Southwark, London SE22 — 24-hour emergency locksmith based in Peckham. Call Lucky Locks on 07984 547185.",
     h1: "Locksmith in East Dulwich, Peckham, Southwark, London SE22",
     kind: "area",
     areaName: "East Dulwich",
     intro: [
-      "Locksmith in East Dulwich, Southwark, London SE22 — 24 hours, based at 65 Glengall Rd, Peckham. Call Lucky Locks on 07984 547185.",
+      "Locksmith in East Dulwich, Southwark, London SE22 — 24 hours, based in Peckham. Call Lucky Locks on 07984 547185.",
       "East Dulwich is the quiet, residential area south of Peckham Rye: Lordship Lane and Grove Vale, East Dulwich station, and street after street of Victorian and Edwardian terraces. The locksmith comes to you from the Peckham base.",
     ],
     sections: [
@@ -361,13 +361,13 @@ export const areaPages: PageData[] = [
       {
         h: "Getting to East Dulwich from Peckham",
         p: [
-          "Lucky Locks is based at 65 Glengall Rd, London SE15 6RU, in Peckham, a short distance north of East Dulwich. The locksmith reaches East Dulwich through Peckham Rye and along Lordship Lane, and comes to you. Tell us where you are and what the lock is doing.",
+          "Lucky Locks is a mobile locksmith based in Peckham, a short distance north of East Dulwich. The locksmith reaches East Dulwich through Peckham Rye and along Lordship Lane, and comes to you. Tell us where you are and what the lock is doing.",
         ],
       },
       {
         h: "Postcode district SE22",
         p: [
-          "East Dulwich sits in the SE22 postcode district. The business address itself is 65 Glengall Rd, London SE15 6RU. Customer postcodes are never published on this site.",
+          "East Dulwich sits in the SE22 postcode district. No street address is published on this site. Customer postcodes are never published on this site.",
         ],
       },
       {
@@ -381,7 +381,7 @@ export const areaPages: PageData[] = [
     faqs: [
       {
         q: "Do you cover East Dulwich SE22?",
-        a: "Yes. Lucky Locks covers East Dulwich, Southwark, London SE22, from the base at 65 Glengall Rd, London SE15 6RU, in Peckham. Call 07984 547185, tell us where you are in East Dulwich, and the locksmith comes to you. Tell us about your door and what the lock is doing.",
+        a: "Yes. Lucky Locks covers East Dulwich, Southwark, London SE22, from Peckham. Call 07984 547185, tell us where you are in East Dulwich, and the locksmith comes to you. Tell us about your door and what the lock is doing.",
       },
       {
         q: "What locksmith services do you offer in East Dulwich?",
@@ -412,12 +412,12 @@ areaPages.push(
   {
     path: "/areas/new-cross/",
     title: "Locksmith New Cross, SE14 | Lucky Locks | 07984 547185",
-    meta: "Locksmith in New Cross, Southwark, London SE14 — 24-hour emergency locksmith based at 65 Glengall Rd, Peckham. Call Lucky Locks on 07984 547185 today.",
+    meta: "Locksmith in New Cross, Southwark, London SE14 — 24-hour emergency locksmith based in Peckham. Call Lucky Locks on 07984 547185 today.",
     h1: "Locksmith in New Cross, Peckham, Southwark, London SE14",
     kind: "area",
     areaName: "New Cross",
     intro: [
-      "Locksmith in New Cross, Southwark, London SE14 — 24 hours, based at 65 Glengall Rd, Peckham. Call Lucky Locks on 07984 547185.",
+      "Locksmith in New Cross, Southwark, London SE14 — 24 hours, based in Peckham. Call Lucky Locks on 07984 547185.",
       "New Cross sits east of Peckham, around New Cross and New Cross Gate stations, with converted flats, student houses and HMOs among its homes. The locksmith comes to you from the Peckham base, a short distance away.",
     ],
     sections: [
@@ -441,13 +441,13 @@ areaPages.push(
       {
         h: "Reaching New Cross from the Peckham base",
         p: [
-          "Lucky Locks is based at 65 Glengall Rd, London SE15 6RU, in Peckham, west of New Cross. The locksmith reaches New Cross along Queens Road and the Old Kent Road, and comes to you. Say where you are and what has happened with the lock or door.",
+          "Lucky Locks is a mobile locksmith based in Peckham, west of New Cross. The locksmith reaches New Cross along Queens Road and the Old Kent Road, and comes to you. Say where you are and what has happened with the lock or door.",
         ],
       },
       {
         h: "Postcode district SE14",
         p: [
-          "New Cross sits in the SE14 postcode district. The business address itself is 65 Glengall Rd, London SE15 6RU. We never publish customer postcodes on this site.",
+          "New Cross sits in the SE14 postcode district. No street address is published on this site. We never publish customer postcodes on this site.",
         ],
       },
       {
@@ -461,7 +461,7 @@ areaPages.push(
     faqs: [
       {
         q: "Do you cover New Cross SE14?",
-        a: "Yes. Lucky Locks covers New Cross, Southwark, London SE14, from the base at 65 Glengall Rd, London SE15 6RU, in Peckham. Call 07984 547185, tell us where you are in New Cross, and the locksmith comes to you. Call 07984 547185 and describe the problem in your own words.",
+        a: "Yes. Lucky Locks covers New Cross, Southwark, London SE14, from Peckham. Call 07984 547185, tell us where you are in New Cross, and the locksmith comes to you. Call 07984 547185 and describe the problem in your own words.",
       },
       {
         q: "What locksmith services do you offer in New Cross?",
@@ -489,12 +489,12 @@ areaPages.push(
   {
     path: "/areas/old-kent-road/",
     title: "Locksmith Old Kent Road | Lucky Locks | 07984 547185",
-    meta: "Locksmith on Old Kent Road, Southwark, London SE15 — 24-hour emergency locksmith based at 65 Glengall Rd, Peckham. Call Lucky Locks on 07984 547185.",
+    meta: "Locksmith on Old Kent Road, Southwark, London SE15 — 24-hour emergency locksmith based in Peckham. Call Lucky Locks on 07984 547185.",
     h1: "Locksmith on Old Kent Road, Peckham, Southwark, London SE15",
     kind: "area",
     areaName: "Old Kent Road",
     intro: [
-      "Locksmith on Old Kent Road, Southwark, London SE15 — 24 hours, based at 65 Glengall Rd, Peckham. Call Lucky Locks on 07984 547185.",
+      "Locksmith on Old Kent Road, Southwark, London SE15 — 24 hours, based in Peckham. Call Lucky Locks on 07984 547185.",
       "The Old Kent Road is one of London's oldest roads, running south-east from the Elephant & Castle towards New Cross. Purpose-built blocks, new-build apartments and shops with flats above line the road, and the locksmith comes to you from the Peckham base.",
     ],
     sections: [
@@ -518,13 +518,13 @@ areaPages.push(
       {
         h: "Getting to the Old Kent Road",
         p: [
-          "Lucky Locks is based at 65 Glengall Rd, London SE15 6RU, in Peckham, just south of the Old Kent Road. The locksmith reaches the road along Queens Road and the Old Kent Road itself, and comes to you. Tell us which building you are in and what the lock is doing.",
+          "Lucky Locks is a mobile locksmith based in Peckham, just south of the Old Kent Road. The locksmith reaches the road along Queens Road and the Old Kent Road itself, and comes to you. Tell us which building you are in and what the lock is doing.",
         ],
       },
       {
         h: "Postcode districts SE1, SE15 and SE14",
         p: [
-          "The Old Kent Road runs across three postcode districts — SE1 at the Elephant & Castle end, SE15 through Peckham, and SE14 towards New Cross. The business address itself is 65 Glengall Rd, London SE15 6RU. Customer postcodes are never published on this site.",
+          "The Old Kent Road runs across three postcode districts — SE1 at the Elephant & Castle end, SE15 through Peckham, and SE14 towards New Cross. No street address is published on this site. Customer postcodes are never published on this site.",
         ],
       },
       {
@@ -538,7 +538,7 @@ areaPages.push(
     faqs: [
       {
         q: "Do you cover Old Kent Road?",
-        a: "Yes. Lucky Locks covers the Old Kent Road, Southwark, London SE15, from the base at 65 Glengall Rd, London SE15 6RU, in Peckham. Call 07984 547185, tell us where you are on the Old Kent Road, and the locksmith comes to you.",
+        a: "Yes. Lucky Locks covers the Old Kent Road, Southwark, London SE15, from Peckham. Call 07984 547185, tell us where you are on the Old Kent Road, and the locksmith comes to you.",
       },
       {
         q: "What locksmith services do you offer on Old Kent Road?",
@@ -566,12 +566,12 @@ areaPages.push(
   {
     path: "/areas/walworth/",
     title: "Locksmith Walworth, SE17 | Lucky Locks | 07984 547185",
-    meta: "Locksmith in Walworth, Southwark, London SE17 — 24-hour emergency locksmith based at 65 Glengall Rd, Peckham. Call Lucky Locks on 07984 547185 today.",
+    meta: "Locksmith in Walworth, Southwark, London SE17 — 24-hour emergency locksmith based in Peckham. Call Lucky Locks on 07984 547185 today.",
     h1: "Locksmith in Walworth, Peckham, Southwark, London SE17",
     kind: "area",
     areaName: "Walworth",
     intro: [
-      "Locksmith in Walworth, Southwark, London SE17 — 24 hours, based at 65 Glengall Rd, Peckham. Call Lucky Locks on 07984 547185.",
+      "Locksmith in Walworth, Southwark, London SE17 — 24 hours, based in Peckham. Call Lucky Locks on 07984 547185.",
       "Walworth sits north of Peckham, along Walworth Road between the Elephant & Castle and Camberwell. Council and ex-council flats and purpose-built blocks make up much of the housing, and the locksmith comes to you from the Peckham base.",
     ],
     sections: [
@@ -595,13 +595,13 @@ areaPages.push(
       {
         h: "How the locksmith reaches Walworth",
         p: [
-          "Lucky Locks is based at 65 Glengall Rd, London SE15 6RU, in Peckham, south-east of Walworth. The locksmith reaches Walworth along the Old Kent Road and Walworth Road, and comes to you. Give us your street and tell us what has happened.",
+          "Lucky Locks is a mobile locksmith based in Peckham, south-east of Walworth. The locksmith reaches Walworth along the Old Kent Road and Walworth Road, and comes to you. Give us your street and tell us what has happened.",
         ],
       },
       {
         h: "Postcode district SE17",
         p: [
-          "Walworth sits in the SE17 postcode district. The business address itself is 65 Glengall Rd, London SE15 6RU. We never publish customer postcodes on this site.",
+          "Walworth sits in the SE17 postcode district. No street address is published on this site. We never publish customer postcodes on this site.",
         ],
       },
       {
@@ -615,7 +615,7 @@ areaPages.push(
     faqs: [
       {
         q: "Do you cover Walworth SE17?",
-        a: "Yes. Lucky Locks covers Walworth, Southwark, London SE17, from the base at 65 Glengall Rd, London SE15 6RU, in Peckham. Call 07984 547185, tell us where you are in Walworth, and the locksmith comes to you. We will explain what the price covers on the call.",
+        a: "Yes. Lucky Locks covers Walworth, Southwark, London SE17, from Peckham. Call 07984 547185, tell us where you are in Walworth, and the locksmith comes to you. We will explain what the price covers on the call.",
       },
       {
         q: "What locksmith services do you offer in Walworth?",
@@ -643,12 +643,12 @@ areaPages.push(
   {
     path: "/areas/bermondsey/",
     title: "Locksmith Bermondsey, SE16 | Lucky Locks | 07984 547185",
-    meta: "Locksmith in Bermondsey, Southwark, London SE16 — 24-hour emergency locksmith based at 65 Glengall Rd, Peckham. Call Lucky Locks on 07984 547185 today.",
+    meta: "Locksmith in Bermondsey, Southwark, London SE16 — 24-hour emergency locksmith based in Peckham. Call Lucky Locks on 07984 547185 today.",
     h1: "Locksmith in Bermondsey, Peckham, Southwark, London SE16",
     kind: "area",
     areaName: "Bermondsey",
     intro: [
-      "Locksmith in Bermondsey, Southwark, London SE16 — 24 hours, based at 65 Glengall Rd, Peckham. Call Lucky Locks on 07984 547185.",
+      "Locksmith in Bermondsey, Southwark, London SE16 — 24 hours, based in Peckham. Call Lucky Locks on 07984 547185.",
       "Bermondsey sits north of Peckham, between the Old Kent Road and the Thames: Bermondsey Street, Jamaica Road, Spa Road and the streets around Bermondsey Spa Gardens. The locksmith comes to you from the Peckham base.",
     ],
     sections: [
@@ -678,13 +678,13 @@ areaPages.push(
       {
         h: "Reaching Bermondsey from Peckham",
         p: [
-          "Lucky Locks is based at 65 Glengall Rd, London SE15 6RU, in Peckham, south of Bermondsey. The locksmith reaches Bermondsey along the Old Kent Road and Jamaica Road, and comes to you. Tell us where you are in Bermondsey and what the lock is doing.",
+          "Lucky Locks is a mobile locksmith based in Peckham, south of Bermondsey. The locksmith reaches Bermondsey along the Old Kent Road and Jamaica Road, and comes to you. Tell us where you are in Bermondsey and what the lock is doing.",
         ],
       },
       {
         h: "Postcode districts SE1 and SE16",
         p: [
-          "Bermondsey falls across the SE1 and SE16 postcode districts — SE1 towards the river and London Bridge, SE16 around Bermondsey Street and the Old Kent Road end. The business address itself is 65 Glengall Rd, London SE15 6RU. Customer postcodes are never published on this site.",
+          "Bermondsey falls across the SE1 and SE16 postcode districts — SE1 towards the river and London Bridge, SE16 around Bermondsey Street and the Old Kent Road end. No street address is published on this site. Customer postcodes are never published on this site.",
         ],
       },
       {
@@ -698,7 +698,7 @@ areaPages.push(
     faqs: [
       {
         q: "Do you cover Bermondsey SE16?",
-        a: "Yes. Lucky Locks covers Bermondsey, Southwark, London SE16, from the base at 65 Glengall Rd, London SE15 6RU, in Peckham. Call 07984 547185, tell us where you are in Bermondsey, and the locksmith comes to you. The locksmith comes to you, so you do not need to travel.",
+        a: "Yes. Lucky Locks covers Bermondsey, Southwark, London SE16, from Peckham. Call 07984 547185, tell us where you are in Bermondsey, and the locksmith comes to you. The locksmith comes to you, so you do not need to travel.",
       },
       {
         q: "What locksmith services do you offer in Bermondsey?",
@@ -726,12 +726,12 @@ areaPages.push(
   {
     path: "/areas/elephant-and-castle/",
     title: "Locksmith Elephant & Castle | Lucky Locks | 07984 547185",
-    meta: "Locksmith in Elephant & Castle, Southwark, London SE1 — 24-hour emergency locksmith based at 65 Glengall Rd, Peckham. Call Lucky Locks on 07984 547185.",
+    meta: "Locksmith in Elephant & Castle, Southwark, London SE1 — 24-hour emergency locksmith based in Peckham. Call Lucky Locks on 07984 547185.",
     h1: "Locksmith in Elephant & Castle, Peckham, Southwark, London SE1",
     kind: "area",
     areaName: "Elephant & Castle",
     intro: [
-      "Locksmith in Elephant & Castle, Southwark, London SE1 — 24 hours, based at 65 Glengall Rd, Peckham. Call Lucky Locks on 07984 547185.",
+      "Locksmith in Elephant & Castle, Southwark, London SE1 — 24 hours, based in Peckham. Call Lucky Locks on 07984 547185.",
       "Elephant & Castle is the busy junction where Walworth Road, the New Kent Road and the Old Kent Road meet — new-build apartments and purpose-built blocks around the station, and ex-council flats on the streets behind. The locksmith comes to you from the Peckham base.",
     ],
     sections: [
@@ -755,13 +755,13 @@ areaPages.push(
       {
         h: "Getting to Elephant & Castle from the base",
         p: [
-          "Lucky Locks is based at 65 Glengall Rd, London SE15 6RU, in Peckham, south-east of Elephant & Castle. The locksmith reaches the area along the Old Kent Road and Walworth Road, and comes to you. Say where you are and what the lock is doing.",
+          "Lucky Locks is a mobile locksmith based in Peckham, south-east of Elephant & Castle. The locksmith reaches the area along the Old Kent Road and Walworth Road, and comes to you. Say where you are and what the lock is doing.",
         ],
       },
       {
         h: "Postcode districts SE1 and SE17",
         p: [
-          "Elephant & Castle falls across the SE1 and SE17 postcode districts — SE1 around the station and towards the river, SE17 towards Walworth. The business address itself is 65 Glengall Rd, London SE15 6RU. Customer postcodes are never published on this site.",
+          "Elephant & Castle falls across the SE1 and SE17 postcode districts — SE1 around the station and towards the river, SE17 towards Walworth. No street address is published on this site. Customer postcodes are never published on this site.",
         ],
       },
       {
@@ -775,7 +775,7 @@ areaPages.push(
     faqs: [
       {
         q: "Do you cover Elephant & Castle?",
-        a: "Yes. Lucky Locks covers Elephant & Castle, Southwark, London SE1, from the base at 65 Glengall Rd, London SE15 6RU, in Peckham. Call 07984 547185, tell us where you are around Elephant & Castle, and the locksmith comes to you.",
+        a: "Yes. Lucky Locks covers Elephant & Castle, Southwark, London SE1, from Peckham. Call 07984 547185, tell us where you are around Elephant & Castle, and the locksmith comes to you.",
       },
       {
         q: "What locksmith services do you offer in Elephant & Castle?",

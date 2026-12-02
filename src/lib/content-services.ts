@@ -11,7 +11,7 @@ export const servicePages: PageData[] = [
     kind: "service",
     serviceName: "Emergency locksmith Peckham",
     intro: [
-      "If a child or pet is locked in, call 999 first. Then call Lucky Locks on 07984 547185 — a 24-hour emergency locksmith in Peckham, Southwark, London SE15, based at 65 Glengall Rd, London SE15 6RU.",
+      "If a child or pet is locked in, call 999 first. Then call Lucky Locks on 07984 547185 — a 24-hour emergency locksmith in Peckham, Southwark, London SE15, based in Peckham.",
       "An emergency locksmith is for the moment a lock stops you getting in, getting out, or locking up. Locked out of your flat late at night, a key snapped in the lock, a door that will not lock after a break-in — call 07984 547185, tell us what has happened, and the locksmith comes to you.",
     ],
     sections: [
@@ -52,7 +52,7 @@ export const servicePages: PageData[] = [
     faqs: [
       {
         q: "Who do I call for an emergency locksmith in Peckham?",
-        a: "Call Lucky Locks on 07984 547185. Lucky Locks is a 24-hour emergency locksmith in Peckham, Southwark, London SE15, based at 65 Glengall Rd, London SE15 6RU. Tell us what has happened with the lock or door and where you are — the locksmith comes to you.",
+        a: "Call Lucky Locks on 07984 547185. Lucky Locks is a 24-hour emergency locksmith in Peckham, Southwark, London SE15, based in Peckham. Tell us what has happened with the lock or door and where you are — the locksmith comes to you.",
       },
       {
         q: "What counts as a locksmith emergency?",

@@ -7,11 +7,11 @@ const CALL = "Call 07984 547185";
 export const homePage: PageData = {
   path: "/",
   title: "Locksmith Peckham, Southwark | Lucky Locks | 07984 547185",
-  meta: "Locksmith in Peckham, Southwark, London SE15 — Lucky Locks is a 24-hour emergency locksmith at 65 Glengall Rd. Call us on 07984 547185 today.",
+  meta: "Locksmith in Peckham, Southwark, London SE15 — Lucky Locks is a 24-hour emergency locksmith in Peckham. Call us on 07984 547185 today.",
   h1: "Locksmith in Peckham, Southwark, London SE15",
   kind: "home",
   intro: [
-    "Lucky Locks is the 24-hour emergency locksmith for Peckham, Southwark and South London, based at 65 Glengall Rd, London SE15 6RU. Call 07984 547185.",
+    "Lucky Locks is the 24-hour emergency locksmith for Peckham, Southwark and South London, based in Peckham. Call 07984 547185.",
     "If you are locked out, your lock has stopped working, or you need the locks changed after a move, call now and tell us what has happened. The locksmith comes to you, explains the work before starting, and tests the lock with you before leaving.",
   ],
   sections: [
@@ -25,7 +25,7 @@ export const homePage: PageData = {
     {
       h: "Areas we cover",
       p: [
-        "Lucky Locks is based at 65 Glengall Rd, London SE15 6RU, and works across Peckham and the nearby parts of South East London. The locksmith comes to you — pick your area to see what the locksmith does there.",
+        "Lucky Locks is based in Peckham, and works across Peckham and the nearby parts of South East London. The locksmith comes to you — pick your area to see what the locksmith does there.",
       ],
       links: HOME_AREAS,
     },
@@ -44,8 +44,8 @@ export const homePage: PageData = {
     {
       h: "Why people call Lucky Locks",
       p: [
-        "Your trusted local locksmith in Southwark, SE15 and South London. Over 4 years of reliable service to residential homeowners.",
-        "Lucky Locks holds 5.0 out of 5 from 24 Google reviews, and is a UKLA Member. The business is based at a real address in Peckham, 65 Glengall Rd, London SE15 6RU, and the phone is answered 24 hours a day. There are no prices published on this site — call 07984 547185 and we will explain what the price covers on the call.",
+        "Your trusted local locksmith in Southwark, SE15 and South London. Locksmith since 2020, serving residential homeowners.",
+        "Lucky Locks holds 5.0 out of 5 from 24 Google reviews. The business is based in Peckham, and the phone is answered 24 hours a day. There are no prices published on this site — call 07984 547185 and we will explain what the price covers on the call.",
       ],
     },
     {
@@ -58,7 +58,7 @@ export const homePage: PageData = {
     {
       h: "Contact Lucky Locks",
       p: [
-        "Phone: 07984 547185 — open 24 hours. Address: 65 Glengall Rd, London SE15 6RU. Email: luckylocks914@gmail.com. The locksmith comes to you; customers are not invited to attend the address.",
+        "Phone: 07984 547185 — open 24 hours. Email: luckylocks914@gmail.com. The locksmith comes to you; there is no shop to visit.",
       ],
       links: [
         { href: "/contact/", anchor: "Contact Lucky Locks" },
@@ -75,7 +75,7 @@ export const homePage: PageData = {
     },
     {
       q: "Where is Lucky Locks based?",
-      a: "Lucky Locks is based at 65 Glengall Rd, London SE15 6RU, in Peckham, Southwark, London SE15. The locksmith attends your home or business — you do not travel to the address. Call 07984 547185 and tell us where you are in Peckham or South East London.",
+      a: "Lucky Locks is a mobile locksmith based in Peckham, Southwark, London SE15. The locksmith attends your home or business — you do not need to travel anywhere. Call 07984 547185 and tell us where you are in Peckham or South East London.",
     },
     {
       q: "Is Lucky Locks open 24 hours?",
@@ -139,7 +139,7 @@ export const servicesHub: PageData = {
     {
       h: "The locksmith comes to you",
       p: [
-        "Lucky Locks is based at 65 Glengall Rd, London SE15 6RU. The locksmith attends your home or business in Peckham or South East London — customers are not invited to attend the address.",
+        "Lucky Locks is based in Peckham. The locksmith attends your home or business in Peckham or South East London — there is no shop to visit.",
       ],
     },
   ],
@@ -156,11 +156,11 @@ export const servicesHub: PageData = {
 export const areasHub: PageData = {
   path: "/areas/",
   title: "Locksmith in Peckham, Southwark | Lucky Locks, SE15",
-  meta: "Locksmith in Peckham, Southwark, London SE15 and nearby South East London areas, based at 65 Glengall Rd. Call Lucky Locks on 07984 547185 today.",
+  meta: "Locksmith in Peckham, Southwark, London SE15 and nearby South East London areas. Call Lucky Locks on 07984 547185 today.",
   h1: "Areas We Cover Around Peckham, Southwark, London SE15",
   kind: "hub",
   intro: [
-    "Lucky Locks is a 24-hour emergency locksmith at 65 Glengall Rd, London SE15 6RU, serving residential homeowners across Peckham, Southwark and South London. Call 07984 547185.",
+    "Lucky Locks is a 24-hour emergency locksmith serving residential homeowners across Peckham, Southwark and South London. Call 07984 547185.",
     "The areas below are the places Lucky Locks covers around Peckham. Each area with its own page is linked; nearby areas are listed as plain text until their own pages are published.",
   ],
   sections: [
@@ -180,13 +180,13 @@ export const areasHub: PageData = {
     {
       h: "Postcode districts",
       p: [
-        "The areas above fall across the SE15, SE5, SE22, SE14, SE1, SE16 and SE17 postcode districts. The business address itself is 65 Glengall Rd, London SE15 6RU. No full postcode is published for any customer address on this site.",
+        "The areas above fall across the SE15, SE5, SE22, SE14, SE1, SE16 and SE17 postcode districts. No street address is published on this site. No full postcode is published for any customer address on this site.",
       ],
     },
     {
       h: "Service area map",
       p: [
-        "The map below shows Peckham, South East London — the area Lucky Locks serves. It is a town-level map, not a pin on the business address. The locksmith comes to you; customers are not invited to attend the address.",
+        "The map below shows Peckham, South East London — the area Lucky Locks serves. It is a town-level map, showing the area served, not a single address. The locksmith comes to you; there is no shop to visit.",
       ],
     },
   ],
@@ -203,30 +203,36 @@ export const areasHub: PageData = {
 export const aboutPage: PageData = {
   path: "/about/",
   title: "About Lucky Locks | Locksmith in Peckham, Southwark",
-  meta: "About Lucky Locks — a 24-hour emergency locksmith at 65 Glengall Rd, London SE15 6RU, serving Peckham and South London. Call 07984 547185 today.",
+  meta: "About Lucky Locks — a 24-hour emergency locksmith serving Peckham and South London. Call 07984 547185 today.",
   h1: "About Lucky Locks",
   kind: "about",
   intro: [
-    "Lucky Locks is a 24-hour emergency locksmith for homes across Peckham, Southwark and South London, based at 65 Glengall Rd, London SE15 6RU — emergency lockouts, lock changes and repairs, UPVC door locks, BS3621 and anti-snap locks, smart locks, key cutting, burglary repairs, safe opening and security systems. Call 07984 547185.",
+    "Lucky Locks is a 24-hour emergency locksmith for homes across Peckham, Southwark and South London, based in Peckham — emergency lockouts, lock changes and repairs, UPVC door locks, BS3621 and anti-snap locks, smart locks, key cutting, burglary repairs, safe opening and security systems. Call 07984 547185.",
   ],
   sections: [
     {
       h: "Your trusted local locksmith",
       p: [
-        "Your trusted local locksmith in Southwark, SE15 and South London. Over 4 years of reliable service to residential homeowners.",
-        "That is the business in its own words. Lucky Locks works for homeowners across Peckham, Southwark, London SE15 and the nearby parts of South London, from a real premises address in Peckham rather than a call centre.",
+        "Your trusted local locksmith in Southwark, SE15 and South London. Locksmith since 2020, serving residential homeowners.",
+        "That is the business in its own words. Lucky Locks works for homeowners across Peckham, Southwark, London SE15 and the nearby parts of South London, as a mobile locksmith in Peckham rather than a call centre.",
       ],
     },
     {
       h: "The locksmith comes to you",
       p: [
-        "Lucky Locks is based at 65 Glengall Rd, London SE15 6RU. When you call, the locksmith attends your home or business — you do not travel to the address, and walk-ins are not invited. Tell us where you are and what has happened with the lock or door, and we will explain what happens next.",
+        "Lucky Locks is based in Peckham. When you call, the locksmith attends your home or business — you do not need to travel anywhere, and walk-ins are not invited. Tell us where you are and what has happened with the lock or door, and we will explain what happens next.",
       ],
     },
     {
-      h: "UKLA Member",
+      h: "Not the hair sparkles brand",
       p: [
-        "Lucky Locks is a UKLA Member. That is the one trade credential published on this site. No membership number is published, and no other credential is claimed.",
+        "Lucky Locks is a locksmith and security company serving London, Croydon and South London since 2020 — not related to Lucky Locks hair sparkles. If you are looking for hair sparkles, that is a different business with a similar name; this website is for the locksmith.",
+      ],
+    },
+    {
+      h: "The locksmith",
+      p: [
+        "Lucky Locks is run by Phillip Stevens, the locksmith who attends the jobs. When you call 07984 547185, you speak to the locksmith who will do the work — not a call centre.",
       ],
     },
     {
@@ -256,12 +262,12 @@ export const aboutPage: PageData = {
 export const contactPage: PageData = {
   path: "/contact/",
   title: "Contact Lucky Locks in Peckham | Call 07984 547185",
-  meta: "Contact Lucky Locks in Peckham, Southwark, London SE15 — call Lucky Locks on 07984 547185, open 24 hours, based at 65 Glengall Rd, London SE15 6RU.",
+  meta: "Contact Lucky Locks in Peckham, Southwark, London SE15 — call Lucky Locks on 07984 547185, open 24 hours, based in Peckham.",
   h1: "Contact Lucky Locks",
   kind: "contact",
   intro: [
     "Call Lucky Locks on 07984 547185 — open 24 hours. The phone is the way to book; there is no online booking form and no messaging service on this site.",
-    "Address: 65 Glengall Rd, London SE15 6RU, United Kingdom. Email: luckylocks914@gmail.com. The locksmith attends your home or business — walk-ins are not invited.",
+    "Email: luckylocks914@gmail.com. The locksmith attends your home or business — walk-ins are not invited.",
   ],
   sections: [
     {
@@ -273,13 +279,13 @@ export const contactPage: PageData = {
     {
       h: "Getting to you",
       p: [
-        "Tell us where you are in Peckham or South East London and the locksmith comes to you. The business is based on Glengall Road in Peckham, SE15, close to Peckham Rye and Queens Road Peckham, and works across Peckham, Nunhead, Camberwell, East Dulwich, New Cross, Old Kent Road, Walworth, Bermondsey and Elephant & Castle.",
+        "Tell us where you are in Peckham or South East London and the locksmith comes to you. The business is based in Peckham, SE15, close to Peckham Rye and Queens Road Peckham, and works across Peckham, Nunhead, Camberwell, East Dulwich, New Cross, Old Kent Road, Walworth, Bermondsey and Elephant & Castle.",
       ],
     },
     {
       h: "Service area map",
       p: [
-        "The map below is a town-level map of Peckham, South East London — the area Lucky Locks serves, not a pin on the business address.",
+        "The map below is a town-level map of Peckham, South East London — the area Lucky Locks serves, showing the area served, not a single address.",
       ],
     },
     {
@@ -342,7 +348,7 @@ export const faqPage: PageData = {
     },
     {
       q: "What is the address for Lucky Locks?",
-      a: "The address is 65 Glengall Rd, London SE15 6RU, United Kingdom, in Peckham, Southwark, London SE15. The locksmith comes to you, so there is no need to travel. Call 07984 547185, tell us where you are, and we will explain what happens next.",
+      a: "There is no street address to visit — Lucky Locks is a mobile locksmith. The locksmith comes to you, so there is no need to travel. Call 07984 547185, tell us where you are, and we will explain what happens next.",
     },
     {
       q: "Can I call a locksmith at night in Peckham?",
@@ -494,7 +500,7 @@ export const privacyPage: PageData = {
     {
       h: "Who runs this site",
       p: [
-        "This website is run by Lucky Locks, a locksmith based at 65 Glengall Rd, London SE15 6RU, United Kingdom. Phone: 07984 547185. Email: luckylocks914@gmail.com.",
+        "This website is run by Lucky Locks, a mobile locksmith based in Peckham, Southwark, London SE15, United Kingdom. Phone: 07984 547185. Email: luckylocks914@gmail.com.",
       ],
     },
     {
@@ -540,17 +546,17 @@ export const privacyPage: PageData = {
 export const termsPage: PageData = {
   path: "/terms/",
   title: "Terms & Conditions | Lucky Locks, Locksmith Peckham",
-  meta: "The terms for using locksmithpeckham.co.uk and calling Lucky Locks, locksmith in Peckham, Southwark, London SE15. Read the full terms and conditions here.",
+  meta: "The terms for using lucky-locks.co.uk and calling Lucky Locks, locksmith in Peckham, Southwark, London SE15. Read the full terms and conditions here.",
   h1: "Terms and Conditions",
   kind: "legal",
   intro: [
-    "These are the terms for using locksmithpeckham.co.uk and for calling Lucky Locks. They are written in plain language. If anything here is unclear, call 07984 547185 or email luckylocks914@gmail.com.",
+    "These are the terms for using lucky-locks.co.uk and for calling Lucky Locks. They are written in plain language. If anything here is unclear, call 07984 547185 or email luckylocks914@gmail.com.",
   ],
   sections: [
     {
       h: "Using this website",
       p: [
-        "This website is provided by Lucky Locks, a locksmith based at 65 Glengall Rd, London SE15 6RU, United Kingdom. You may use it to find out about our locksmith services and to call us. You must not use it in a way that breaks the law, or to try to damage or disrupt the site.",
+        "This website is provided by Lucky Locks, a mobile locksmith based in Peckham, Southwark, London SE15, United Kingdom. You may use it to find out about our locksmith services and to call us. You must not use it in a way that breaks the law, or to try to damage or disrupt the site.",
       ],
     },
     {
@@ -586,7 +592,7 @@ export const termsPage: PageData = {
     {
       h: "Contact",
       p: [
-        "Lucky Locks, 65 Glengall Rd, London SE15 6RU, United Kingdom. Phone: 07984 547185. Email: luckylocks914@gmail.com. Open 24 hours.",
+        "Lucky Locks — mobile locksmith, Peckham, Southwark, London SE15. Phone: 07984 547185. Email: luckylocks914@gmail.com. Open 24 hours.",
       ],
     },
   ],
