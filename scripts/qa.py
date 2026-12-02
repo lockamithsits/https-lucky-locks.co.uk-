@@ -98,9 +98,10 @@ def main():
     check("unique h1s", len({v[0] for v in h1s.values() if v}) == len(h1s))
     check("no h1==title", all(titles[p] != (h1s[p][0] if h1s[p] else "") for p in pages))
     check("no locksmithpeckham.co.uk refs", "locksmithpeckham.co.uk" not in "".join(pages.values()))
-    check("no GSC meta (omitted, domain-specific)", "google-site-verification" not in "".join(pages.values()))
-    check("no GTM (omitted, domain-specific)", "googletagmanager" not in "".join(pages.values()))
-    check("no old GSC html file", not os.path.exists(os.path.join(OUT, "googleb7d79ba7b0fa42b4.html")))
+    check("GSC meta present (lucky-locks.co.uk)", all('content="k-FtyncRN_VwdCH8duXek_qIbDl-gwnFfnoO3e-I_68"' in h for h in pages.values()))
+    check("GTM-5K8MTG5X present on every page", all("googletagmanager.com/gtm.js?id=GTM-5K8MTG5X" in h for h in pages.values()))
+    check("no old GTM-K5K2DLQS (v1, locksmithpeckham)", "GTM-K5K2DLQS" not in "".join(pages.values()))
+    check("GSC html file present", os.path.exists(os.path.join(OUT, "googleb7d79ba7b0fa42b4.html")) and open(os.path.join(OUT, "googleb7d79ba7b0fa42b4.html")).read().strip() == "google-site-verification: googleb7d79ba7b0fa42b4.html")
 
     # --- FAQ byte-match ---
     total_faq = 0

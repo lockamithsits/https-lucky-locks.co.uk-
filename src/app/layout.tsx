@@ -6,15 +6,18 @@ import { MobileCtaBar } from "@/components/MobileCtaBar";
 import "./globals.css";
 import "./article.css";
 
-// NOTE: No GSC verification meta and no GTM container on this build.
-// v1's values belonged to locksmithpeckham.co.uk and are domain-specific.
-// Owner to supply the lucky-locks.co.uk GSC verification + GTM container.
+// GSC verification (meta + googleb7d79ba7b0fa42b4.html) and GTM container
+// GTM-5K8MTG5X for lucky-locks.co.uk, supplied by the owner 2026-12-02.
+// v1's values belonged to locksmithpeckham.co.uk and are NOT used here.
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.domain),
   title: "Locksmith Peckham, Southwark | Lucky Locks | 07984 547185",
   description:
     "Locksmith in Peckham, Southwark, London SE15 — Lucky Locks is a 24-hour emergency locksmith in Peckham. Call us on 07984 547185 today.",
+  verification: {
+    google: "k-FtyncRN_VwdCH8duXek_qIbDl-gwnFfnoO3e-I_68",
+  },
   openGraph: {
     siteName: SITE.name,
     type: "website",
@@ -41,6 +44,14 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en-GB">
+      <head>
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5K8MTG5X"></script>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date());`,
+          }}
+        />
+      </head>
       <body>
         <Header />
         <main id="main-content" className="mx-auto max-w-6xl px-4 pb-28 pt-6 sm:px-6 md:pb-12">

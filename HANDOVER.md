@@ -157,3 +157,11 @@ Keyword-to-URL map = the table above (one primary query per page; no two pages s
 - FAQ answer band is 30–70 words in `qa.py`; the guides hub DOES carry FAQs (3), unlike the v1 hubs.
 - `src/lib/content-new.ts` holds all 15 new pages (3 services + call-out fee + 7 areas + guides hub + 3 guides); `src/lib/pages.ts` wires them into `allPages`.
 - Do NOT push: no remote configured, no token. Work committed locally @ 51d341f ("Lucky Locks rebuild: 51 pages (15 new), QA 64/64, clean zip ready").
+
+## Update 2026-12-02 — GSC verification + GTM added (owner-supplied)
+
+- GSC meta `k-FtyncRN_VwdCH8duXek_qIbDl-gwnFfnoO3e-I_68` in layout metadata (every page) + verification file `public/googleb7d79ba7b0fa42b4.html` (content `google-site-verification: googleb7d79ba7b0fa42b4.html`).
+- GTM container `GTM-5K8MTG5X` in `<head>` on every page (gtm.js async + dataLayer/gtag inline, as supplied by the owner).
+- QA script updated: the 3 old "no GSC/GTM" checks are now presence checks (GSC meta + GTM on every page, no old GTM-K5K2DLQS, verification file present with exact content). QA: PASS 65 FAIL 0 (own run).
+- NOTE: the verification filename `googleb7d79ba7b0fa42b4.html` matches the one used for the Autos Craft site — if GSC rejects the file method, the meta tag is the fallback (it is the authoritative verification for this property).
+- New clean zip: `lucky-locks-cloudflare-2026-12-02.zip` (80 files, includes the verification file).
