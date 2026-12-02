@@ -186,8 +186,15 @@ export function Header() {
         Skip to main content
       </a>
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 px-4 sm:px-6">
-        <Link href="/" className="py-3">
-          <span className="block text-xl font-extrabold leading-none text-[#0b2138]">Lucky Locks</span>
+        <Link href="/" className="py-3" aria-label="Lucky Locks — home">
+          <img
+            src="/logo.png"
+            alt="Lucky Locks — Locksmith in Peckham, Southwark, London SE15"
+            width={837}
+            height={283}
+            fetchPriority="high"
+            className="h-11 w-auto"
+          />
           <span className="mt-1 block text-xs text-slate-600">Locksmith in Peckham, Southwark, London SE15</span>
         </Link>
         <nav className="hidden items-center lg:flex" aria-label="Main">

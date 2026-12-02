@@ -11,6 +11,8 @@ export function locksmithNode() {
     "@id": LOCKSMITH_ID,
     name: "Lucky Locks",
     url: `${SITE.domain}/`,
+    logo: `${SITE.domain}/logo.png`,
+    image: `${SITE.domain}/logo.png`,
     telephone: SITE.phoneIntl,
     email: SITE.email,
     description: SITE.summary,

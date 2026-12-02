@@ -17,8 +17,10 @@ export const SITE = {
 
 // NOTE: v1 baked a GSC verification meta + GTM container (GTM-K5K2DLQS) that
 // were supplied for locksmithpeckham.co.uk. They are domain-specific and do
-// NOT belong to lucky-locks.co.uk, so they are deliberately omitted here.
-// Owner to supply the lucky-locks.co.uk GSC verification + GTM container.
+// NOT belong to lucky-locks.co.uk. The lucky-locks.co.uk values (GSC meta
+// k-FtyncRN_VwdCH8duXek_qIbDl-gwnFfnoO3e-I_68, verification file
+// googleb7d79ba7b0fa42b4.html, GTM-5K8MTG5X) live in src/app/layout.tsx.
+// These constants are unused; do not reintroduce the v1 values here.
 export const GSC_META: string | null = null;
 export const GTM_ID: string | null = null;
 
