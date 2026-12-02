@@ -156,4 +156,4 @@ Keyword-to-URL map = the table above (one primary query per page; no two pages s
 - `scripts/gen-llms.py` reads the built `out/` — run it, then rebuild so `public/llms*.txt` land in `out/`.
 - FAQ answer band is 30–70 words in `qa.py`; the guides hub DOES carry FAQs (3), unlike the v1 hubs.
 - `src/lib/content-new.ts` holds all 15 new pages (3 services + call-out fee + 7 areas + guides hub + 3 guides); `src/lib/pages.ts` wires them into `allPages`.
-- Do NOT push: no remote configured, no token. `git log`: base 8da9277, repoint a00116e, this work uncommitted at handover time (commit before any push decision).
+- Do NOT push: no remote configured, no token. Work committed locally @ 51d341f ("Lucky Locks rebuild: 51 pages (15 new), QA 64/64, clean zip ready").
