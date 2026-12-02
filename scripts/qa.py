@@ -199,6 +199,8 @@ def main():
     check("built css has tailwind utilities", ".bg-" in css and ".flex" in css and len(css) > 5000, f"css {len(css)} chars")
     check("og image exists", os.path.exists(os.path.join(OUT, "og-image.png")))
     check("og meta 51/51", sum(1 for h in pages.values() if 'property="og:image"' in h and "/og-image.png" in h) == 51)
+    check("hero image exists", os.path.exists(os.path.join(OUT, "hero-locksmith.webp")))
+    check("hero on home only", sum(1 for h in pages.values() if 'class="hero' in h) == 1 and 'class="hero' in pages.get("/", ""))
 
     # --- tel / wa.me / forms ---
     all_html = "".join(pages.values())

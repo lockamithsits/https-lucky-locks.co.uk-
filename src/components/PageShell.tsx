@@ -25,6 +25,23 @@ const TRUST_CHIPS = [
 export function PageShell({ page }: { page: PageData }) {
   const isHome = page.kind === "home";
   const showTrust = isHome || page.kind === "service";
+  const heroBody = (
+    <>
+      <h1>{page.h1}</h1>
+      {page.intro.map((p, i) => (
+        <p key={i} className={i === 0 ? "lead" : undefined}>
+          {p}
+        </p>
+      ))}
+      {showTrust && (
+        <ul className="trust-strip" aria-label="Key facts">
+          {TRUST_CHIPS.map((c) => (
+            <li key={c}>{c}</li>
+          ))}
+        </ul>
+      )}
+    </>
+  );
   return (
     <article className="prose-article">
       {!isHome && page.crumbs.length > 0 && (
@@ -42,18 +59,12 @@ export function PageShell({ page }: { page: PageData }) {
           </ol>
         </nav>
       )}
-      <h1>{page.h1}</h1>
-      {page.intro.map((p, i) => (
-        <p key={i} className={i === 0 ? "lead" : undefined}>
-          {i === 0 && page.kind !== "legal" ? p : p}
-        </p>
-      ))}
-      {showTrust && (
-        <ul className="trust-strip" aria-label="Key facts">
-          {TRUST_CHIPS.map((c) => (
-            <li key={c}>{c}</li>
-          ))}
-        </ul>
+      {isHome ? (
+        <section className="hero -mx-4 sm:-mx-6" aria-label="Introduction">
+          <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">{heroBody}</div>
+        </section>
+      ) : (
+        heroBody
       )}
       {page.sections.map((s) => (
         <section key={s.h}>
