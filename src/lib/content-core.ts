@@ -13,6 +13,10 @@ export const homePage: PageData = {
   intro: [
     "Lucky Locks is the 24-hour emergency locksmith for Peckham, Southwark and South London, based in Peckham. Call 07984 547185.",
     "If you are locked out, your lock has stopped working, or you need the locks changed after a move, call now and tell us what has happened. The locksmith comes to you, explains the work before starting, and tests the lock with you before leaving.",
+    "Lucky Locks has been the locksmith for Peckham since 2020. The business is run by Phillip Stevens, the locksmith who answers the phone and attends the jobs, so the person you describe the problem to is the person who turns up at your door. There is no call centre in between, and nothing you said on the phone has to be passed along to someone else.",
+    "The locksmith works across Peckham, Nunhead, Camberwell, Denmark Hill, Walworth, Bermondsey, Elephant and Castle, Rotherhithe and Surrey Quays, as well as Croydon and the wider parts of South London. Wherever you are in those areas, the locksmith comes to you — there is no shop to visit, and you do not need to travel anywhere with a broken lock or a door that will not open.",
+    "People call for all kinds of reasons: a key snapped in the lock, a door that will only lock from one side, a UPVC door that has dropped and will not lift the handle, new locks after a move, or a lock that has been forced and needs making safe. Whatever it is, describe it in your own words — you do not need to know the name of the lock or the part that has failed.",
+    "Call for a fixed quote before work starts. Tell us what has happened with the lock or door, and the locksmith will explain the work and the price on the call, in plain language, before anything is agreed. If you are locked out now, call 07984 547185 straight away — the phone is answered around the clock.",
   ],
   sections: [
     {
@@ -35,10 +39,40 @@ export const homePage: PageData = {
         "Calling a locksmith should be straightforward, especially when you are standing outside your own front door. This is what happens when you call Lucky Locks on 07984 547185.",
       ],
       list: [
-        "Tell us what has happened — locked out, a lock that will not turn, a door that will not lock, or locks you want changed.",
-        "Tell us where you are and what kind of door and lock it is, as far as you know.",
-        "The locksmith attends and looks at the lock first, then explains the work and the price on the call.",
-        "The work is done and the lock, handle and keys are tested with you before the locksmith leaves.",
+        "Call 07984 547185 and describe the problem in your own words — a lockout, a lock that has stopped working, or locks you want changed after a move — and tell us where you are and what kind of door it is, as far as you know.",
+        "The locksmith comes to you, looks at the lock and the door first, and talks through what needs doing before anything is taken apart.",
+        "You agree a fixed quote before work starts. The work is then done, and the lock, the handle and each key are tested with you before the locksmith leaves.",
+      ],
+    },
+    {
+      h: "What to have ready when you call",
+      p: [
+        "You do not need to know the make of your lock or the name of the part that has failed — that is the locksmith's job to work out once he is looking at the door. A few details on the call make the visit smoother, though, and they take less than a minute to give.",
+      ],
+      list: [
+        "Where you are — the street and area, so the locksmith can find the right door, especially in a block of flats or a converted house.",
+        "What kind of door it is — timber, UPVC or composite — and whether it is the front door, a back door or an internal door.",
+        "What the lock is doing — turning without engaging, sticking when you turn the key, or not throwing the bolt at all.",
+        "Whether anyone is locked in or out, and whether the door is the only way in — that changes what the locksmith brings and what he does first.",
+      ],
+    },
+    {
+      h: "What affects the cost",
+      p: [
+        "There is no single price for locksmith work, because no two jobs are the same. What you pay depends on what the job involves, and the locksmith talks through each part of it on the call, so you know what the price covers before any work starts.",
+        "The kind of job is the first thing that shapes the price. Getting into a property you are locked out of, swapping a cylinder, mending the mechanism inside a UPVC door and fitting a smart lock are different kinds of work. Each one takes different parts and a different amount of time, so each one is priced on its own.",
+        "The time of the visit matters too. A locksmith called out after midnight, on a Sunday or on a bank holiday is attending outside ordinary working hours, and that is reflected in the price. The locksmith will say so when you call, so the figure you agree is the figure for your visit, at your time.",
+        "The parts the job needs are the next part of the price. A standard cylinder, a five-lever mortice lock, a multipoint gearbox or a smart lock are different parts with different costs, and the locksmith checks which one fits your door before quoting. How many locks and doors are involved matters as well — changing the locks on a front door and a back door is more work, and more parts, than changing one lock on its own.",
+        "The door itself shapes the job as well. Timber, UPVC and composite doors each take their own kind of lock, and a door that has sagged on its hinges can mean extra work before a new lock will sit and turn as it should.",
+      ],
+    },
+    {
+      h: "How the work is done",
+      p: [
+        "When the locksmith looks at your lock, the first step is working out what has actually gone wrong. Sometimes a lock can be repaired — a worn cylinder, a latch that has slipped out of line, or a handle that has come loose. Sometimes repair is not the sensible choice, because the lock is too worn or too old to be trusted again, and replacing it is the better option. The locksmith will lay out both choices, explain why one suits your door and the other does not, and let you decide before any work starts.",
+        "If you are locked out, the locksmith tries to open the door without damaging the lock first. Picking or bypassing a lock takes more patience than drilling it out, but it leaves your lock and your door as they were. Drilling is only used when the lock cannot be opened any other way, and the locksmith will say so before doing it.",
+        "Before a new lock is fitted, the locksmith checks that it suits the door it is going on — the size, the fitting and the way the door closes — because a lock that does not fit properly will wear out or stop working again. Once the work is done, every door that was worked on is tested: the lock, the handle and each key, with you there, so you can see it working before the locksmith leaves.",
+        "A new lock is only as good as the door it sits on, so the locksmith looks at the hinges and the frame as well as the lock itself. A door that has sagged will wear a new lock out again, so the alignment is put right first. Any mess made during the work is cleared up before the locksmith leaves.",
       ],
     },
     {
@@ -54,39 +88,6 @@ export const homePage: PageData = {
         "These are real Google reviews of Lucky Locks. Read all 24 Google reviews on our reviews page.",
       ],
       links: [{ href: "/reviews/", anchor: "Read all 24 Google reviews" }],
-    },
-    {
-      h: "Locksmith guides",
-      p: [
-        "Plain advice about locks, doors and keys, written by the locksmith who attends the jobs — what to do when you are locked out, what BS3621 means, and how to tell a real locksmith from a rogue one.",
-      ],
-      links: [
-        { href: "/guides/locked-out-what-to-do/", anchor: "Locked out — what to do" },
-        { href: "/guides/bs3621-explained/", anchor: "BS3621 locks, explained" },
-        { href: "/guides/how-to-spot-a-rogue-locksmith/", anchor: "How to spot a rogue locksmith" },
-      ],
-    },
-    {
-      h: "Locksmith guides",
-      p: [
-        "Plain advice about locks, doors and keys, written by the locksmith who attends the jobs — what to do when you are locked out, what BS3621 means, and how to tell a real locksmith from a rogue one.",
-      ],
-      links: [
-        { href: "/guides/locked-out-what-to-do/", anchor: "Locked out — what to do" },
-        { href: "/guides/bs3621-explained/", anchor: "BS3621 locks, explained" },
-        { href: "/guides/how-to-spot-a-rogue-locksmith/", anchor: "How to spot a rogue locksmith" },
-      ],
-    },
-    {
-      h: "Locksmith guides",
-      p: [
-        "Plain advice about locks, doors and keys, written by the locksmith who attends the jobs — what to do when you are locked out, what BS3621 means, and how to tell a real locksmith from a rogue one.",
-      ],
-      links: [
-        { href: "/guides/locked-out-what-to-do/", anchor: "Locked out — what to do" },
-        { href: "/guides/bs3621-explained/", anchor: "BS3621 locks, explained" },
-        { href: "/guides/how-to-spot-a-rogue-locksmith/", anchor: "How to spot a rogue locksmith" },
-      ],
     },
     {
       h: "Locksmith guides",
@@ -155,6 +156,8 @@ export const servicesHub: PageData = {
   kind: "hub",
   intro: [
     "These are the locksmith services Lucky Locks offers in Peckham, Southwark, London SE15. Every service below is a live page — pick the one that matches what has happened, or call 07984 547185 and describe it in your own words.",
+    "Nineteen services are listed below, covering the jobs homes and businesses in Peckham ask for most: getting back in when you are locked out, changing and repairing locks, UPVC door locks, BS3621 locks, smart locks, key cutting, key safes, window locks, burglary repairs, safe opening, and work for landlords and businesses. Every service has its own page with the detail of what the work involves.",
+    "Call for a fixed quote before work starts. Whatever the service, the locksmith looks at the lock first, explains the work and the price on the call, and tests the lock with you before leaving. If you are not sure which service matches your problem, call 07984 547185 and describe it in your own words — you do not need to know the name of the service.",
   ],
   sections: [
     {
@@ -163,6 +166,17 @@ export const servicesHub: PageData = {
         "Nineteen services, all carried out by Lucky Locks for homes and businesses in Peckham and South East London. If your job is not listed here, call 07984 547185 and ask — do not assume it is offered.",
       ],
       links: HUB_SERVICES,
+    },
+    {
+      h: "How to choose the right service",
+      p: [
+        "Start with what has happened, not with the name of a service. The list below is grouped by the situation you are in, so find the one that sounds like yours.",
+        "If you cannot get in, you need the emergency locksmith service. That covers being locked out of your home or business, a key that has snapped in the lock, or a lock that has failed with you on the wrong side of the door. Call 07984 547185 and tell us where you are.",
+        "If the lock is stiff, sticking, or only works from one side, a repair is usually the first thing to look at. The lock repair page covers cylinders, latches and handles that have worn or slipped, and the UPVC door lock repair page covers multipoint mechanisms, gearboxes and handles on UPVC doors that will not lift or lock.",
+        "If you have moved home, lost a set of keys, or want keys held by someone else to stop working, you need a lock change. The lock change page covers swapping the cylinder or lock so old keys no longer turn it. If the lock itself is worn out, damaged after a break-in, or too old to be trusted, a full lock replacement is the better choice — the replacement page explains the difference between changing a lock and replacing one.",
+        "If you want a different kind of security, look at the specialist pages. BS3621 locks are the five-lever mortice locks fitted to timber front doors. Smart locks replace the key with a code, a card or a phone. Key safes hold a spare key outside the property, window locks secure windows that open, and the burglary repair page covers making a door safe again after it has been forced. For landlords and businesses there are pages for rental properties, commercial premises, new flats and safes.",
+        "If none of these sounds like your situation, or your job covers more than one of them, call 07984 547185 and describe it. The locksmith will say which service fits, or whether the job needs a look first before anyone can say what it involves.",
+      ],
     },
     {
       h: "Open 24 hours",
@@ -206,6 +220,9 @@ export const areasHub: PageData = {
   intro: [
     "Lucky Locks is a 24-hour emergency locksmith serving residential homeowners across Peckham, Southwark and South London. Call 07984 547185.",
     "The areas below are the places Lucky Locks covers around Peckham. Each area with its own page is linked; nearby areas are listed as plain text until their own pages are published.",
+    "Lucky Locks is based in Peckham, in the London borough of Southwark, and works as a mobile locksmith — the locksmith attends your home or business, so there is no shop to visit. The areas below are the places around Peckham where the locksmith works, each with its own page. Call 07984 547185 and tell us where you are, and the locksmith will explain what happens next.",
+    "Call for a fixed quote before work starts. Whatever area you are in, the price is agreed on the call before any work starts, and the finished work is tested with you — lock, handle and keys — before the locksmith leaves. Open 24 hours, 7 days a week, for homes and businesses across Peckham and South East London.",
+    "The work covers homes and businesses alike — lockouts, changes, repairs, UPVC doors, BS3621 and smart locks, key cutting and the rest of the services listed on this site. Pick your area below to see what the locksmith does there.",
   ],
   sections: [
     {
@@ -214,6 +231,17 @@ export const areasHub: PageData = {
         "Seventeen areas around Peckham, each with its own page covering the locksmith services available there, the postcode district, and the streets and stations nearby.",
       ],
       links: HUB_AREAS,
+    },
+    {
+      h: "How coverage works",
+      p: [
+        "Coverage on this site works in two layers. The areas with their own page are the places the locksmith works in most often, and each page sets out the locksmith services available there. The nearby areas listed in plain text are places without a page of their own yet — they are named here so you can see them, not as a promise of a page to come.",
+        "The areas run from Peckham itself out across Southwark and South East London, and as far as Croydon. Each area page covers the same locksmith services, so the work does not change from one area to the next — only where the locksmith is attending.",
+        "If your area is not listed on this page at all, that does not mean the locksmith cannot attend. Call 07984 547185 and ask whether the locksmith can attend — tell us where you are and what has happened with the lock or door, and the locksmith will say whether the job can be taken on.",
+        "Lewisham is named on this page in plain text, without a page of its own. If you are in Lewisham, call and ask whether the locksmith can attend.",
+        "When you call, the locksmith will ask where you are and what has happened with the lock or door, and will explain what happens next. The locksmith attends your home or business, so there is nothing to travel to.",
+        "It helps to have a few details ready when you call: where you are, what kind of door it is, and what has happened with the lock. There is no need to know the name of the lock or which part has failed — describe it in your own words and the locksmith will take it from there.",
+      ],
     },
     {
       h: "Nearby areas",
@@ -265,6 +293,16 @@ export const aboutPage: PageData = {
       h: "The locksmith comes to you",
       p: [
         "Lucky Locks is based in Peckham. When you call, the locksmith attends your home or business — you do not need to travel anywhere, and walk-ins are not invited. Tell us where you are and what has happened with the lock or door, and we will explain what happens next.",
+      ],
+    },
+    {
+      h: "How the work is approached",
+      p: [
+        "Every job starts with looking at the lock and the door before anything is taken apart. A lock that will not turn, a door that will not lock and a key that will not come out can each have more than one cause, and the cause decides the work — so the locksmith finds the cause first and talks it through with you.",
+        "Once the cause is clear, the locksmith sets out the choices in plain language: what can be repaired, what would need replacing, and why one makes more sense than the other for your door. If a repair would only hold for a short while, the locksmith will say so, and explain what replacing the lock would change.",
+        "Call for a fixed quote before work starts. No work starts until you have picked the option you want and agreed the price for it. If the lock turns out to be something the locksmith cannot help with, that is said plainly on the call or at the door, rather than the work being started anyway.",
+        "The work is done with the door and the frame in mind as well as the lock, because a new lock on a door that has dropped out of line will wear out again. When the work is finished, the lock, the handle and the keys are tested with you, and the work area is left as it was found. The old lock is shown to you before it is taken away, so you can see what was wrong with it.",
+        "Lucky Locks has worked this way since 2020, as a mobile locksmith rather than a call centre. When you call 07984 547185, the person who answers is Phillip Stevens, the locksmith who attends the jobs and does the work — the same person who looks at the lock, explains the choices and tests the finished job with you.",
       ],
     },
     {
@@ -454,6 +492,15 @@ export const pricesPage: PageData = {
       h: "The time of the call",
       p: [
         "When you call can affect the price. Work in the middle of the night or on a bank holiday is different from work in the middle of a weekday. This page does not publish any figure for that — call 07984 547185, describe the problem, and we will explain what the price covers on the call.",
+      ],
+    },
+    {
+      h: "Why one job costs more than another",
+      p: [
+        "Two locksmith jobs are rarely the same price, and the reason is rarely a single thing. The price of a job is made up of the work itself, the parts it needs, the time it is done at and how much of the property is involved — and the locksmith goes over each of those parts on the call, so the quote you agree is for your job, not a figure taken from a list.",
+        "The work itself is the starting point. Getting back into a property, swapping a cylinder, mending a mechanism and fitting a lock that was never there before are all different kinds of work, and they take different amounts of time and different tools. A job that needs a door taken apart to reach the mechanism inside is a bigger job than one where the fault sits in the cylinder alone.",
+        "Parts are the next part of the price. Locks are not all alike: a plain cylinder, a five-lever mortice lock, a gearbox for a multipoint door and a smart lock are different pieces of hardware, and each one is matched to the door it goes on. Where more than one lock or door is involved — a front door and a back door, or every external door in a house — the parts and the work add up together.",
+        "The time of the visit plays a part as well. A call answered after midnight, on a Sunday or on a bank holiday is a call answered outside ordinary hours, and the locksmith will say how that is reflected in the price when you call. Complexity plays a part too: a door that has dropped, a frame that has moved or a lock that has been forced can turn a straightforward job into one that needs more work before the lock will sit right.",
       ],
     },
     {
