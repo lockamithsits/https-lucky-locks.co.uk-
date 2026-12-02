@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""QA for Lucky Locks rebuild (lucky-locks.co.uk).
+"""QA for Lucky Locks rebuild (www.locksmithpeckham.co.uk).
 Data-driven: derives the page set from out/ + sitemap.xml, then checks
 titles 50-60 / metas 140-155 (decoded), uniqueness, canonicals, FAQ
 byte-match, placeholders, claim sweep, tel/wa.me/forms, shingles (20-word),
@@ -18,7 +18,7 @@ from html.parser import HTMLParser
 PROJ = sys.argv[1] if len(sys.argv) > 1 else os.path.expanduser("~/workspace/lucky-locks")
 OUT = os.path.join(PROJ, "out")
 WS = os.path.expanduser("~/workspace")
-DOMAIN = "https://lucky-locks.co.uk"
+DOMAIN = "https://www.locksmithpeckham.co.uk"
 PHONE = "07984 547185"
 TEL = "+447984547185"
 
@@ -97,10 +97,11 @@ def main():
     check("unique metas", len(set(metas.values())) == len(metas))
     check("unique h1s", len({v[0] for v in h1s.values() if v}) == len(h1s))
     check("no h1==title", all(titles[p] != (h1s[p][0] if h1s[p] else "") for p in pages))
-    check("no locksmithpeckham.co.uk refs", "locksmithpeckham.co.uk" not in "".join(pages.values()))
-    check("GSC meta present (lucky-locks.co.uk)", all('content="k-FtyncRN_VwdCH8duXek_qIbDl-gwnFfnoO3e-I_68"' in h for h in pages.values()))
-    check("GTM-5K8MTG5X present on every page", all("googletagmanager.com/gtm.js?id=GTM-5K8MTG5X" in h for h in pages.values()))
-    check("no old GTM-K5K2DLQS (v1, locksmithpeckham)", "GTM-K5K2DLQS" not in "".join(pages.values()))
+    check("no lucky-locks.co.uk refs (old domain)", "lucky-locks.co.uk" not in "".join(pages.values()))
+    check("no apex locksmithpeckham.co.uk refs (www is canonical)", not re.search(r"(?<!www\.)locksmithpeckham\.co\.uk", "".join(pages.values())))
+    check("GSC meta present (www.locksmithpeckham.co.uk)", all('content="QfUn6DjJ_V8JZUYGAPDHyTPyVvzmvs5zxBdFtVjAJqY"' in h for h in pages.values()))
+    check("GTM-K5K2DLQS present on every page", all("googletagmanager.com/gtm.js?id=GTM-K5K2DLQS" in h for h in pages.values()))
+    check("no old GTM-5K8MTG5X (lucky-locks.co.uk)", "GTM-5K8MTG5X" not in "".join(pages.values()))
     check("GSC html file present", os.path.exists(os.path.join(OUT, "googleb7d79ba7b0fa42b4.html")) and open(os.path.join(OUT, "googleb7d79ba7b0fa42b4.html")).read().strip() == "google-site-verification: googleb7d79ba7b0fa42b4.html")
 
     # --- FAQ byte-match ---
@@ -178,7 +179,7 @@ def main():
     for f in ["llms.txt", "llms-full.txt"]:
         fp = os.path.join(OUT, f)
         if os.path.exists(fp):
-            urls = {u.rstrip("/") + "/" for u in re.findall(r"https://lucky-locks\.co\.uk/[^\s\"')]*", open(fp).read())}
+            urls = {u.rstrip("/") + "/" for u in re.findall(r"https://www\.locksmithpeckham\.co\.uk/[^\s\"')]*", open(fp).read())}
             urls = {u if u.endswith("//") is False else u for u in urls}
             page_urls = {u for u in urls if u == f"{DOMAIN}/" or u in {f"{DOMAIN}{p}" for p in paths}}
             check(f"{f} 51 urls", len(page_urls) == 51, f"got {len(page_urls)}")
@@ -249,7 +250,7 @@ def main():
         ("luckylocks.co.uk (hair brand domain)", r"luckylocks\.co\.uk", all_html.lower()),
         ("facebook", r"facebook", all_vis.lower()),
         ("undefined metadata", r"verification[^<]{0,40}undefined", all_html),
-        ("www.lucky-locks", r"www\.lucky-locks", all_html),
+        ("lucky-locks.co.uk (old domain)", r"lucky-locks\.co\.uk", all_html),
     ]
     for name, pat, hay in bans:
         n = len(re.findall(pat, hay))

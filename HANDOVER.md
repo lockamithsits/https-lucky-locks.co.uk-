@@ -1,6 +1,6 @@
-# HANDOVER — Lucky Locks rebuild (lucky-locks.co.uk)
+# HANDOVER — Lucky Locks rebuild (www.locksmithpeckham.co.uk)
 
-**Status:** Build complete, QA green (64/64), clean drag-drop zip ready. **NOT pushed** — no remote, no token. Owner deploys the zip.
+**Status:** Domain migrated 2026-12-02 — canonical is now https://www.locksmithpeckham.co.uk (was lucky-locks.co.uk, apex). Build complete, QA green (69/69), clean drag-drop zip ready. Pushed @ c4dde8d (pre-migration); migration committed locally, push pending (no token on file).
 
 **Deploy zip:** `~/workspace/lucky-locks-cloudflare-2026-12-02.zip` — 79 files, 762,640 bytes (~745 KB), md5 `7f27869e00528f12b607b8a0202c133e`. All 49 sitemap pages present as HTML; 0 Next.js internal `.txt` files; includes `404.html`, `sitemap.xml`, `robots.txt`, `llms.txt`, `llms-full.txt`, `_headers`, `_redirects` (comment-only, no rules).
 
@@ -165,3 +165,24 @@ Keyword-to-URL map = the table above (one primary query per page; no two pages s
 - QA script updated: the 3 old "no GSC/GTM" checks are now presence checks (GSC meta + GTM on every page, no old GTM-K5K2DLQS, verification file present with exact content). QA: PASS 65 FAIL 0 (own run).
 - NOTE: the verification filename `googleb7d79ba7b0fa42b4.html` matches the one used for the Autos Craft site — if GSC rejects the file method, the meta tag is the fallback (it is the authoritative verification for this property).
 - New clean zip: `lucky-locks-cloudflare-2026-12-02.zip` (80 files, includes the verification file).
+
+## Update 2026-12-02 — DOMAIN MIGRATION: canonical is now www.locksmithpeckham.co.uk
+
+Owner order 2026-12-02 12:22 PST ("Yes — move the new site to www.locksmithpeckham.co.uk"). The v2 build was ALREADY serving on www.locksmithpeckham.co.uk (verified live before the swap: content-pass markers present, v2-only pages 200, sitemap 49 URLs) but with the old domain in its tags — this change is the build-side domain swap only.
+
+- **New canonical:** https://www.locksmithpeckham.co.uk (www, not apex). All 49 sitemap URLs are the same paths on the new domain — no page redirects are needed for the migration itself.
+- **GSC:** meta `QfUn6DjJ_V8JZUYGAPDHyTPyVvzmvs5zxBdFtVjAJqY` (Peckham property, owner-supplied via v1) in layout metadata; verification file `public/googleb7d79ba7b0fa42b4.html` now holds the v1 file's content (54 bytes, trailing newline; md5 `039e737a0ff0b2e3231f52109a6e41d3`) — same filename as before, different bytes (the lucky-locks file was 53 bytes, no trailing newline). Meta tag is authoritative; file is the fallback.
+- **GTM:** container `GTM-K5K2DLQS` (Peckham property) in `<head>` on every page.
+- **Retired (must NOT be reintroduced):** GSC meta `k-FtyncRN_VwdCH8duXek_qIbDl-gwnFfnoO3e-I_68`, GTM-5K8MTG5X, canonical lucky-locks.co.uk.
+- **Files changed:** `src/lib/site.ts` (domain + NOTE comment), `src/app/layout.tsx` (GSC meta, GTM, comments), `src/lib/content-core.ts` (terms meta + intro domain swap; meta trimmed "Read the full terms and conditions here" → "Read the full terms here" to stay 140–155 after the longer domain — now 143 chars), `src/lib/content-new.ts` (comment), `public/_redirects` (comment now says apex→www), `scripts/gen-llms.py` (BASE + FACTS website line), `scripts/qa.py` (DOMAIN, GSC/GTM checks flipped, llms regex, www-ban → old-domain ban, +1 new check: no apex-form locksmithpeckham.co.uk refs).
+- **Regenerated:** `public/llms.txt` + `llms-full.txt` (51 pages, 270 FAQs, 49 sitemap URLs, all new domain).
+- **Verification (own runs):** `pnpm build` green (twice: before + after llms regen); QA **PASS 69, FAIL 0** (68 + the new apex check); local preview: home canonical https://www.locksmithpeckham.co.uk/, GSC meta QfUn…, GTM-K5K2DLQS, og:url new domain, JSON-LD url new domain, robots sitemap ref new domain, verification file 200 with correct content, sitemap 49/49 new-domain URLs, 0 old-domain strings in sitemap; grep across all of `out/`: **zero** `lucky-locks.co.uk` strings, zero old GSC/GTM values, zero apex-form `https://locksmithpeckham.co.uk` URLs. (The only historical mentions of the old domain left are code comments in site.ts/layout.tsx and this HANDOVER + the competitor-analysis doc.)
+- **Deliberately unchanged:** titles, h1s, copy, FAQs, phone, images, no new pages, no new claims. Street address STILL not published (v1 published 65 Glengall Rd — v2's stance stands: unconfirmed). Repo name `https-lucky-locks.co.uk-` unchanged.
+- **Supersedes:** §3 domain bullet (apex canonical, www→apex), §5 gaps #1 (GSC/GTM — now the Peckham values) and #7 (deploy decision — ANSWERED: replace; v2 moves to the Peckham domain), §7 deploy steps (below).
+
+## Deploy steps (owner) — post-migration
+
+1. Deploy the new `lucky-locks-cloudflare-2026-12-02.zip` (drag-drop) or Git-deploy the pushed branch, to the Pages project serving www.locksmithpeckham.co.uk.
+2. Attach apex `locksmithpeckham.co.uk` + `www.locksmithpeckham.co.uk` to that Pages project; Bulk Redirects (zone level, NOT `_redirects`): apex → www (301), and `lucky-locks.co.uk` (+ www) → `https://www.locksmithpeckham.co.uk` (301).
+3. GSC Verify on the **Peckham property** (meta authoritative, file fallback) → submit the 49-URL sitemap (same 49 URLs, new domain) → Request Indexing: home, `/areas/se15/`, `/areas/croydon/`, `/locksmith-call-out-fee/`, `/guides/` first.
+4. GBP website link should point to www.locksmithpeckham.co.uk. The old lucky-locks.co.uk apex still serves the old WordPress site — the 301 in step 2 retires it.

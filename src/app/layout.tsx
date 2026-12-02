@@ -6,9 +6,11 @@ import { MobileCtaBar } from "@/components/MobileCtaBar";
 import "./globals.css";
 import "./article.css";
 
-// GSC verification (meta + googleb7d79ba7b0fa42b4.html) and GTM container
-// GTM-5K8MTG5X for lucky-locks.co.uk, supplied by the owner 2026-12-02.
-// v1's values belonged to locksmithpeckham.co.uk and are NOT used here.
+// GSC verification (meta + googleb7d79ba7b0fa42b4.html, Peckham property
+// file) and GTM container GTM-K5K2DLQS for www.locksmithpeckham.co.uk,
+// owner-supplied. Site moved here from lucky-locks.co.uk 2026-12-02;
+// the old values (GSC k-FtyncRN_VwdCH8duXek_qIbDl-gwnFfnoO3e-I_68,
+// GTM-5K8MTG5X) are retired and must NOT be reintroduced.
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.domain),
@@ -16,7 +18,7 @@ export const metadata: Metadata = {
   description:
     "Locksmith in Peckham, Southwark, London SE15 — Lucky Locks is a 24-hour emergency locksmith in Peckham. Call us on 07984 547185 today.",
   verification: {
-    google: "k-FtyncRN_VwdCH8duXek_qIbDl-gwnFfnoO3e-I_68",
+    google: "QfUn6DjJ_V8JZUYGAPDHyTPyVvzmvs5zxBdFtVjAJqY",
   },
   openGraph: {
     siteName: SITE.name,
@@ -44,7 +46,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en-GB">
       <head>
-        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5K8MTG5X"></script>
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K5K2DLQS"></script>
         <script
           dangerouslySetInnerHTML={{
             __html: `window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date());`,

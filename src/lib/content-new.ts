@@ -3,7 +3,7 @@ import type { PageData } from "./page-data";
 const L = (href: string, anchor: string) => ({ href, anchor });
 
 /**
- * New pages for the lucky-locks.co.uk rebuild (PDF Part 5 P1 core).
+ * New pages for the www.locksmithpeckham.co.uk rebuild (PDF Part 5 P1 core).
  * All copy is original. Facts come from the owner's GBP service list and the
  * v1 project; nothing is invented. No £ figures, no arrival times, no street
  * address, no DBS / insurance / accreditation claims anywhere.

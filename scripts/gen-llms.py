@@ -12,7 +12,7 @@ from html import unescape
 SITE = sys.argv[1] if len(sys.argv) > 1 else os.path.expanduser("~/workspace/lucky-locks")
 OUT = os.path.join(SITE, "out")
 PUB = os.path.join(SITE, "public")
-BASE = "https://lucky-locks.co.uk"
+BASE = "https://www.locksmithpeckham.co.uk"
 
 LABELS = {
     "/": "Home",
@@ -115,7 +115,7 @@ FACTS = """# Lucky Locks
 > Lucky Locks is a locksmith and security company serving London, Croydon and South London since 2020 — not related to Lucky Locks hair sparkles. A 24-hour emergency locksmith for homes across Peckham, Southwark and South London. Call 07984 547185.
 
 - Business name: Lucky Locks
-- Website: https://lucky-locks.co.uk/
+- Website: https://www.locksmithpeckham.co.uk/
 - Phone: 07984 547185
 - Hours: Open 24 hours, 7 days a week
 - Email: luckylocks914@gmail.com

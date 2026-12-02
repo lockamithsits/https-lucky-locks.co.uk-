@@ -644,11 +644,11 @@ export const privacyPage: PageData = {
 export const termsPage: PageData = {
   path: "/terms/",
   title: "Terms & Conditions | Lucky Locks, Locksmith Peckham",
-  meta: "The terms for using lucky-locks.co.uk and calling Lucky Locks, locksmith in Peckham, Southwark, London SE15. Read the full terms and conditions here.",
+  meta: "The terms for using www.locksmithpeckham.co.uk and calling Lucky Locks, locksmith in Peckham, Southwark, London SE15. Read the full terms here.",
   h1: "Terms and Conditions",
   kind: "legal",
   intro: [
-    "These are the terms for using lucky-locks.co.uk and for calling Lucky Locks. They are written in plain language. If anything here is unclear, call 07984 547185 or email luckylocks914@gmail.com.",
+    "These are the terms for using www.locksmithpeckham.co.uk and for calling Lucky Locks. They are written in plain language. If anything here is unclear, call 07984 547185 or email luckylocks914@gmail.com.",
   ],
   sections: [
     {
