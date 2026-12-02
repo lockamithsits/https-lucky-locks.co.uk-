@@ -92,6 +92,12 @@ export const servicePages: PageData[] = [
     h1: "Locked Out in Peckham, Southwark, London SE15",
     kind: "service",
     serviceName: "Locked out Peckham",
+    image: {
+      src: "/images/key-in-door-lock.webp",
+      alt: "A hand turning a key in a door lock — emergency locksmith",
+      width: 1200,
+      height: 795,
+    },
     intro: [
       "Locked out in Peckham, Southwark, London SE15? Call Lucky Locks on 07984 547185 — the locksmith comes to you. If a child or pet is locked in, call 999 first.",
       "Being locked out usually happens at the worst moment — late at night, with shopping in your hands, or on your way to work. Stay where you are, keep your phone charged, and call 07984 547185. Tell us where you are and what kind of door it is, and we will explain what happens next.",
@@ -249,6 +255,12 @@ export const servicePages: PageData[] = [
     h1: "Lock Replacement in Peckham, Southwark, London SE15",
     kind: "service",
     serviceName: "Lock replacement Peckham",
+    image: {
+      src: "/images/door-handle-keyhole.webp",
+      alt: "Brass door handle with a keyhole on a dark wooden door — lock replacement",
+      width: 1200,
+      height: 1500,
+    },
     intro: [
       "A lock replacement in Peckham, Southwark, London SE15 means taking out a worn, damaged or outdated lock and fitting a new one in its place. Lucky Locks replaces locks on front doors, internal doors and back doors across Peckham. Call 07984 547185.",
       "Locks wear out. A cylinder that turns without engaging, a mortice lock that sticks, a handle that drops — these are signs the lock itself has reached the end of its working life, and replacing it is the honest fix.",

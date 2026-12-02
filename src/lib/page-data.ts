@@ -40,6 +40,8 @@ export type PageData = {
   map?: boolean;
   /** Service name for the Service schema node. */
   serviceName?: string;
+  /** Optional supporting photo shown after the intro (stock or real job photo). */
+  image?: { src: string; alt: string; width: number; height: number };
   /** Area name for the Service schema node on area pages. */
   areaName?: string;
   /** Breadcrumb trail (label, href) after Home. */

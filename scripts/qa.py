@@ -207,6 +207,18 @@ def main():
     tel_links = re.findall(r'href="tel:([^"]+)"', all_html)
     check("tel: all +447984547185", tel_links and all(t == TEL for t in tel_links), f"{len(tel_links)} tel links, bad: {sorted(set(t for t in tel_links if t != TEL))[:3]}")
     check("no wa.me links", "wa.me" not in all_html)
+    # --- images: every <img> has alt text and the file exists ---
+    img_bad = []
+    for path, html in pages.items():
+        for m in re.finditer(r'<img[^>]*>', html):
+            tag = m.group(0)
+            am = re.search(r'alt="([^"]*)"', tag)
+            sm = re.search(r'src="([^"]+)"', tag)
+            if not am or not am.group(1).strip():
+                img_bad.append(f"{path}: img without alt")
+            if sm and sm.group(1).startswith("/") and not os.path.exists(os.path.join(OUT, sm.group(1).lstrip("/"))):
+                img_bad.append(f"{path}: missing file {sm.group(1)}")
+    check("all imgs have alt + file exists", not img_bad, "; ".join(img_bad[:3]))
     check("no <form>", "<form" not in all_html.lower())
     check("no whatsapp", "whatsapp" not in visible_text(all_html).lower())
 

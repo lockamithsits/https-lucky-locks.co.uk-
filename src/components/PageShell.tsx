@@ -66,6 +66,18 @@ export function PageShell({ page }: { page: PageData }) {
       ) : (
         heroBody
       )}
+      {page.image && (
+        <figure className="page-image">
+          <img
+            src={page.image.src}
+            alt={page.image.alt}
+            width={page.image.width}
+            height={page.image.height}
+            loading="lazy"
+            decoding="async"
+          />
+        </figure>
+      )}
       {page.sections.map((s) => (
         <section key={s.h}>
           <h2 id={s.id}>{s.h}</h2>
