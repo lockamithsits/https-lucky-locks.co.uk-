@@ -20,9 +20,13 @@ python3 scripts/gen-llms.py  # regenerate public/llms.txt + llms-full.txt from o
 
 ## Cloudflare Pages settings
 
+- Framework preset: Next.js (static export)
 - Build command: `pnpm build`
 - Build output directory: `out`
-- Deploy the clean drag-drop zip (`~/workspace/lucky-locks-cloudflare-2026-12-02.zip`): HTML + `_next/static` + public assets only — never a raw copy of `out/` (it carries ~255 Next.js internal `.txt` files that break the Pages upload).
+- Node version: 22 (`.nvmrc` in the repo; Pages reads it)
+- Root directory: `/` (repo root)
+- Git integration: connect this repo in the Pages dashboard (Workers & Pages → Create → Pages → Connect to Git → pick `lockamithsits/https-lucky-locks.co.uk-` → `master` branch → use the settings above → Save and Deploy). Every push to `master` then redeploys automatically.
+- Drag-drop also works: deploy the clean zip (`~/workspace/lucky-locks-cloudflare-2026-12-02.zip`): HTML + `_next/static` + public assets only — never a raw copy of `out/` (it carries ~255 Next.js internal `.txt` files that break the Pages upload).
 - Attach apex + www; redirect www→apex with Cloudflare **Bulk Redirects** (not `_redirects`).
 
 ## Locked facts
