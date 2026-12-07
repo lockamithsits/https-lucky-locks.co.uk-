@@ -7,7 +7,7 @@ const CALL = "Call 07984 547185";
 export const homePage: PageData = {
   path: "/",
   title: "Locksmith Peckham, Southwark | Lucky Locks | 07984 547185",
-  meta: "Locksmith in Peckham, Southwark, London SE15 — Lucky Locks is a 24-hour emergency locksmith in Peckham. Call us on 07984 547185 today. We come to you.",
+  meta: "Locksmith Peckham, Southwark, London SE15 — Lucky Locks, 24-hour emergency locksmith near you. Call 07984 547185 now — the locksmith comes to you.",
   h1: "Locksmith in Peckham, Southwark, London SE15",
   kind: "home",
   intro: [
@@ -32,6 +32,18 @@ export const homePage: PageData = {
         "Lucky Locks is based in Peckham, and works across Peckham and the nearby parts of South East London. The locksmith comes to you — pick your area to see what the locksmith does there.",
       ],
       links: HOME_AREAS,
+    },
+    {
+      h: "Locksmith near me in Peckham",
+      p: [
+        "When you search for a locksmith near me in Peckham, you want someone local — not a call centre in another part of the country, and not a number that passes you from one person to the next. Lucky Locks is based in Peckham itself, and the locksmith who takes your call is the locksmith who attends the job, whether you are in Peckham, Peckham Rye, Nunhead, Camberwell or the streets around them.",
+        "Being near matters when you are locked out or a door will not lock. The locksmith is already in the area, so call 07984 547185, say where you are and what the door is doing, and the locksmith comes to you. The phone is answered 24 hours a day, there is no shop to visit, and there is no form to fill in.",
+      ],
+      links: [
+        { href: "/emergency-locksmith-peckham/", anchor: "emergency locksmith in Peckham" },
+        { href: "/key-cutting-peckham/", anchor: "key cutting in Peckham" },
+        { href: "/lock-change-peckham/", anchor: "lock change in Peckham" },
+      ],
     },
     {
       h: "How it works",
@@ -137,6 +149,14 @@ export const homePage: PageData = {
     {
       q: "Do you fit BS3621 locks in Peckham?",
       a: "Yes. Lucky Locks fits BS3621 locks in Peckham, Southwark, London SE15 — five-lever mortice locks for timber front doors. Call 07984 547185 and tell us about your door, and the locksmith will talk through the fitting and the price on the call.",
+    },
+    {
+      q: "Is there a locksmith near me in Peckham?",
+      a: "Yes — Lucky Locks is based in Peckham, Southwark, London SE15, and the locksmith covers Peckham, Peckham Rye, Nunhead, Camberwell and the nearby parts of South East London. Call 07984 547185, tell us the street and what the lock is doing, and the locksmith comes to you. The phone is answered 24 hours a day, and there is no shop to visit.",
+    },
+    {
+      q: "Do you cover SE22 and East Dulwich as well as SE15?",
+      a: "Yes — the SE22 streets around East Dulwich are covered too, from the same Peckham base as Peckham itself, Peckham Rye, Nunhead and Camberwell. Call 07984 547185 with the street name and what the lock is doing, and the locksmith comes to you from Peckham. The phone is answered 24 hours a day.",
     },
   ],
   related: [

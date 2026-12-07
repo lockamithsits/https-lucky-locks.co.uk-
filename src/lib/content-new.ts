@@ -65,6 +65,13 @@ export const newServicePages: PageData[] = [
           "Do not oil the track. Oil holds the grit in place and makes the rollers slip, and it ends up on the floor. If the door still drags after the track is clear, or if a roller has worn flat, the door needs adjusting or the roller needs replacing — that is a job for the locksmith, because the panels are heavy and the door has to come off the track to reach the rollers.",
         ],
       },
+      {
+        h: "Bi-fold door locks across Southwark",
+        p: [
+          "Bi-fold doors are not only in Peckham — they appear in the newer flats and rear extensions across Southwark, from Bermondsey and Rotherhithe to Walworth and Surrey Quays. The locks are the same multipoint systems with shoot bolts at the top and bottom of the panels, and the faults are the same too: a door that has dropped on its track, a gearbox that has worn, or a handle that will not lift. Call 07984 547185 and tell us where the door is and what it is doing.",
+          "The locksmith covers Southwark from the Peckham base, so a bi-fold door in Bermondsey or Walworth is looked at in the same way as one in Peckham itself — the door, the track and the lock together, before any work is agreed. Tell us how many panels the door has and whether it opens onto a garden, a conservatory or a balcony, and the locksmith will explain what the repair involves.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -90,6 +97,14 @@ export const newServicePages: PageData[] = [
       {
         q: "Should I oil a stiff bi-fold door track?",
         a: "No. Oil holds grit in the track and makes the rollers slip, and it ends up on the floor. Brush the track clear and wipe the rollers instead. If the door still drags after the track is clear, the door needs adjusting or a roller needs replacing — call 07984 547185 and tell the locksmith what the door is doing.",
+      },
+      {
+        q: "Do you repair bi-fold door locks in Southwark?",
+        a: "Yes. Lucky Locks repairs bi-fold door locks across Southwark — Peckham, Bermondsey, Walworth, Rotherhithe and Surrey Quays. Call 07984 547185, tell us where the door is and what it is doing, and the locksmith will look at the door, the track and the lock together before any work is agreed.",
+      },
+      {
+        q: "Why does my bi-fold door lock only work when I push the door?",
+        a: "The door has usually dropped on its track, so the locking points only line up with the keeps when the door is pushed into place. The handle lifts and the bolts move, but they pass the keep without catching it. Call 07984 547185 and tell us what the door is doing — the locksmith looks at the door, the track and the lock together.",
       },
     ],
     related: [
@@ -162,6 +177,19 @@ export const newServicePages: PageData[] = [
           "Ask, too, what the price covers — the cameras, the recorder, the fitting and the set-up — so there is nothing added at the end. A straightforward locksmith explains all of this before the work starts, and tests every camera with you before leaving.",
         ],
       },
+      {
+        h: "CCTV installer in Peckham",
+        p: [
+          "A CCTV installer in Peckham should start with a walk around the property, not with a box of cameras. The locksmith looks at the entrances, the side passage and the back of the house, agrees where each camera goes, and only then starts drilling. Call 07984 547185 and tell us about your property, and the locksmith will explain what the survey looks at before anything is fitted.",
+          "Fitting is only half the job. The cameras have to be set up so the pictures are clear at night as well as in the day, the recorder has to be put somewhere it cannot be taken, and you have to be shown how to look at the pictures on your phone. The locksmith tests every camera with you before leaving, so you can see what each one covers.",
+        ],
+      },
+      {
+        h: "Cameras for a flat above a shop",
+        p: [
+          "A flat above a shop has its own camera needs. The front door to the flat is usually reached from a side passage or a stairwell, and the camera that matters is the one that sees who comes up those stairs. The shop below has its own entrances, and its cameras are a separate job. Tell the locksmith whether the flat or the shop needs the cameras, and the positions are agreed for that property alone.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -191,6 +219,14 @@ export const newServicePages: PageData[] = [
       {
         q: "Do I need Wi-Fi for CCTV cameras?",
         a: "Not for wired cameras — they run a cable from each camera back to the recorder, and the pictures are stored inside the property. Wireless cameras connect over your Wi-Fi, and they still need power. The locksmith will tell you which suits your property after looking at it.",
+      },
+      {
+        q: "Are you a CCTV installer in Peckham?",
+        a: "Yes — CCTV is fitted for homes and small businesses in Peckham, Southwark, London SE15, with cameras over entrances, drives and shop fronts, set up so you can view them on your phone. Call 07984 547185 and tell us about your property, and the locksmith will explain what the survey looks at before anything is fitted.",
+      },
+      {
+        q: "How long do CCTV recordings last?",
+        a: "It depends on the recorder and how much storage it has. The pictures are stored on a recorder inside the property, and how far back they go depends on the storage — the locksmith will explain what the recorder holds when the system is set up. Call 07984 547185 and ask about the recorder for your home or business.",
       },
     ],
     related: [
@@ -259,6 +295,13 @@ export const newServicePages: PageData[] = [
           "The communal entrance is not yours to change — it belongs to the building, and the managing agent holds the keys. Window locks, key safes and smart locks can be fitted at the same visit if you want them, and the locksmith will tell you what is fitted on each door before any work is agreed.",
         ],
       },
+      {
+        h: "Keys for a flat share",
+        p: [
+          "A flat share needs more keys than a flat lived in by one person — one for each housemate, and one kept somewhere safe for the day someone loses theirs. The locksmith cuts the keys at the same visit as the lock change, so nobody is left waiting for a copy. Decide before the visit how many copies each door needs, and say who will hold the spare.",
+          "A key safe is worth thinking about for a flat share. The spare sits behind a code the housemates share, so a key locked inside means a walk to the safe rather than a call to the locksmith — and the code changes when a housemate moves out. The locksmith can fit a key safe at the same visit as the lock change, on a solid wall near the front door.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -284,6 +327,14 @@ export const newServicePages: PageData[] = [
       {
         q: "Can you change the locks on the day I move in?",
         a: "Yes. Tell the locksmith when you move in and how many doors need new locks, and the visit is booked around your moving day. The locksmith changes the locks, cuts the keys with you, and tests every lock and key before leaving.",
+      },
+      {
+        q: "We are moving into a flat share in Peckham — how many keys do we need?",
+        a: "One for each housemate, plus one kept somewhere safe — with someone you trust, or in a key safe near the front door. The locksmith cuts the keys at the same visit as the lock change, so nobody is left waiting for a copy. Call 07984 547185 and tell us how many housemates there are.",
+      },
+      {
+        q: "Can you fit a key safe at the same time as a lock change?",
+        a: "Yes. The locksmith can fit a key safe on the same visit as a lock change, bolted to a solid wall near the front door. The spare key sits behind a code the household shares, and the code changes when someone moves out. Call 07984 547185 and tell us where the safe would go.",
       },
     ],
     related: [
@@ -1184,6 +1235,18 @@ export const guidePages: PageData[] = [
           "Once you are back inside, check where the keys are. If they were locked inside, put them somewhere you will not lock them in again — a hook by the door, or a spare with a neighbour you trust. If the keys are lost, the lock needs changing, because the lost key could still be used to get in — call 07984 547185 and tell the locksmith what has happened. And if the lock was stiff or the key was hard to turn before you were locked out, say so — a lock that is wearing out is worth looking at before it fails altogether. A spare key with a neighbour is worth more than a spare key under a mat — a mat is the first place anyone looks.",
         ],
       },
+      {
+        h: "Locked out with no key",
+        p: [
+          "Being locked out with no key at all is different from locking the keys inside — there is no key to find, and the lock has to be opened and then changed. Tell the locksmith when you call that you have no key, because the visit covers two jobs: getting you in, and fitting a new lock so the lost key no longer works. The locksmith will ask for proof that the home is yours before opening it, and the new lock is tested with you once it is fitted.",
+        ],
+      },
+      {
+        h: "Locked out of a flat in a block",
+        p: [
+          "A lockout from a flat in a block has one extra step: the communal entrance. The locksmith needs to get through the communal door before reaching your flat door, so tell us when you call whether there is a caretaker, a buzzer, or a neighbour who can let the locksmith in. The proof the locksmith asks for is the same — something that shows the flat is yours — and the flat door itself is opened the same way as any other door.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -1205,6 +1268,14 @@ export const guidePages: PageData[] = [
       {
         q: "I have lost my keys, not locked them inside. What do I do?",
         a: "A lost key means a lock change, not just an opening — the lost key could still be used to get in. Call 07984 547185 and tell the locksmith what has happened, and the locksmith will explain the work.",
+      },
+      {
+        q: "I am locked out and I have no key — what happens?",
+        a: "Call 07984 547185 and tell us you have no key. The locksmith opens the door, asks for proof that the home is yours, and then changes the lock so the lost key no longer works. The new lock is tested with you, and spare keys can be cut at the same visit.",
+      },
+      {
+        q: "Can a locksmith open my door if I have lost all my keys?",
+        a: "Yes. A lost key is not a locked door — the locksmith can open the door and then change the lock, so the lost keys stop working. Call 07984 547185, tell us the keys are lost, and have some ID ready, because the locksmith will ask for proof that the property is yours before opening it.",
       },
     ],
     related: [
@@ -1271,6 +1342,13 @@ export const guidePages: PageData[] = [
           "The standard is a benchmark, not a law. Nobody is required by law to fit a BS3621 lock — but insurers use it to say what counts as a secure lock, and many home insurance policies ask for it on timber front and back doors.",
         ],
       },
+      {
+        h: "British standard locks on a survey or a valuation",
+        p: [
+          "A surveyor or a mortgage valuer may note the locks when they look at a house, and British Standard locks are the ones they usually name for timber front and back doors. The note is not a demand — it is a record of what is fitted, and of whether the locks meet the standard insurers ask for. If a survey has named the locks, call 07984 547185, tell the locksmith what the survey says and what kind of door it is, and the locksmith will look at the door and explain what needs to be fitted.",
+          "The same applies when an insurer asks what is fitted. The answer they want is the standard the lock meets, not the brand — BS3621 on a timber door, or TS007 on a euro cylinder. Keep the receipt and the box the lock came in, so the answer is in writing rather than a guess.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -1292,6 +1370,14 @@ export const guidePages: PageData[] = [
       {
         q: "What is the difference between BS3621 and TS007?",
         a: "BS3621 is the standard for mortice locks and rim locks on timber doors. TS007 is the standard for euro cylinders in UPVC and composite doors. A three-star TS007 cylinder, or a one-star cylinder with a two-star handle, resists snapping, drilling and picking.",
+      },
+      {
+        q: "What is a British Standard lock?",
+        a: "A British Standard lock is a lock that has been tested and certified to a British Standard — BS3621 for mortice locks and rim locks on timber doors, or TS007 for euro cylinders in UPVC and composite doors. The kitemark on the faceplate shows the lock was certified, not just claimed. Call 07984 547185 if you are unsure what your lock meets.",
+      },
+      {
+        q: "Is a British Standard lock the same as a five-lever lock?",
+        a: "Not quite. A five-lever lock is a type of mortice lock, and a BS3621 lock is usually a five-lever mortice lock that has passed the tests in the standard — the bolt length, the resistance to drilling and picking, and the number of key differs. A five-lever lock without the kitemark has not been certified to BS3621. Call 07984 547185 and the locksmith will tell you what is fitted.",
       },
     ],
     related: [
@@ -1359,6 +1445,13 @@ export const guidePages: PageData[] = [
           "Ask for the price in writing — a text or an email — before the visit. A written quote is the proof you need if the price changes at the door, and a locksmith who will not write it down is a locksmith to avoid.",
         ],
       },
+      {
+        h: "Cash-only and no receipt",
+        p: [
+          "A locksmith who will only take cash, and will not give a receipt, is one to walk away from. A receipt is the record of the job — what was done, what was fitted and what was paid — and without one you have no proof if the lock fails or if you need to claim. A locksmith who takes card payment and gives a receipt has nothing to hide; the paper trail protects you as well as them.",
+          "The same goes for a price that will not be put in writing. Ask for the figure by text or email before the visit, and keep it. If the price at the door is higher than the price in writing, that message is the proof of what was agreed — and a locksmith who will not write the price down is a locksmith to avoid.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -1380,6 +1473,14 @@ export const guidePages: PageData[] = [
       {
         q: "I have been overcharged by a locksmith. What do I do?",
         a: "Keep the receipt and write down what was quoted on the phone and what was charged at the door. Report the business to Trading Standards through Citizens Advice, on 0808 223 1133. If you paid by card, ask your bank about a chargeback.",
+      },
+      {
+        q: "How do I check a locksmith is genuine before I call?",
+        a: "Search for the business name and see what comes up — a real locksmith has a website, a Google Business Profile with reviews, and a phone number that answers. Lucky Locks can be found that way: 24 Google reviews at 5.0 stars, an Instagram account at @luckylock5, and the number 07984 547185, answered by the locksmith who attends the job.",
+      },
+      {
+        q: "Can a locksmith ask me to pay in cash only?",
+        a: "A locksmith can ask, but you do not have to agree — and a locksmith who will only take cash and will not give a receipt is one to walk away from. Ask for the price in writing before the visit, pay by card where you can, and always get a receipt that says what was done and what it cost. Call 07984 547185 for a locksmith you can check.",
       },
     ],
     related: [

@@ -63,6 +63,13 @@ export const servicePages: PageData[] = [
           "While you wait, do not try to take the lock apart or force the handle — a forced handle can break the gearbox on a UPVC door or snap a key in a cylinder, and both turn a repair into a replacement. Leave the door and the lock as they are. The locksmith looks at the handle, the cylinder and the locking points, explains what has failed, and puts it right.",
         ],
       },
+      {
+        h: "Emergency locksmith work across South London",
+        p: [
+          "Lucky Locks is based in Peckham, and emergency work goes out across South London from there — Southwark and Croydon, as well as Peckham itself. A lockout in Walworth, a door that will not lock in Bermondsey, or a break-in in Camberwell is the same kind of call: ring 07984 547185, say what has happened and where you are, and the locksmith comes to you.",
+          "The phone is answered 24 hours a day for emergency work — at night, on weekends and on bank holidays. If you are locked out in South London, call 07984 547185 and tell us where you are; the locksmith comes to you, and there is no shop to visit.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -96,6 +103,14 @@ export const servicePages: PageData[] = [
       {
         q: "What should I have ready when I ring for an emergency locksmith?",
         a: "Your address, a short description of what has happened, and the kind of door it is, as far as you know. Have some ID ready too, because the locksmith will ask for proof that the property is yours before opening it. Keep your phone charged and stay where the locksmith can find you.",
+      },
+      {
+        q: "Do you cover emergency locksmith work outside Peckham?",
+        a: "Yes. Emergency work goes out across South London from the Peckham base — Southwark and Croydon, as well as Peckham itself. Call 07984 547185, say what has happened and where you are, and the locksmith comes to you. The phone is answered 24 hours a day, 7 days a week.",
+      },
+      {
+        q: "What should I do if my door will not lock at night?",
+        a: "Ring 07984 547185 and stay inside with the door closed and your phone with you. Say the door will not lock and which door it is — front or back — and leave the lock alone until the locksmith arrives. Forcing the handle or taking the lock apart can break the gearbox or snap a key, and both turn a repair into a replacement.",
       },
     ],
     related: [
@@ -382,6 +397,12 @@ export const servicePages: PageData[] = [
           "Where the door allows it, the new lock goes into the same pocket as the old one, so the door itself is not cut again. The keep on the frame is checked too — a new lock throwing into a worn or loose keep will not hold the door as it should. Once fitted, the lock, the handle and the keys are tested with you, with the door open and with the door closed.",
         ],
       },
+      {
+        h: "When the old lock is an unusual size",
+        p: [
+          "Some doors carry locks that are no longer made, or a mortice lock cut to a size that is not standard any more. The locksmith measures the pocket, the backset and the keyhole position before choosing a replacement, because a lock that does not fit the door will not sit square and will wear out again. The keep on the frame is checked at the same time, because the bolt needs a sound keep to throw into.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -411,6 +432,14 @@ export const servicePages: PageData[] = [
       {
         q: "Can a new lock be fitted into the same hole as the old one?",
         a: "Where the door allows it, yes. A new mortice lock can often go into the same pocket cut for the old one, so the door itself is not cut again. The locksmith measures the door and the existing lock first. The keep on the frame is checked too, because a new lock needs a sound keep to throw into.",
+      },
+      {
+        q: "How do I know if my lock needs replacing or just repairing?",
+        a: "If the lock itself has had its day — worn out, damaged, or too weak for the door — it needs replacing; if only one part has failed and the rest is sound, a repair can do. The locksmith looks at the lock and the door together and tells you honestly which of the two you need. Call 07984 547185 and tell us what the lock is doing.",
+      },
+      {
+        q: "Do you replace locks on internal doors as well as front doors?",
+        a: "Yes — the locks on internal doors are replaced too, not just the front door. A bedroom door lock, a bathroom lock or a simple latch is fitted where the old one sticks, rattles or no longer holds the door shut. Call 07984 547185, tell us which internal doors need attention, and the locksmith will look at them in the same visit as the front door.",
       },
     ],
     related: [
@@ -603,6 +632,13 @@ servicePages.push(
           "Lift the handle fully before you turn the key, every time — the locking points need the full lift to engage. Do not slam the door, and do not hang heavy bags on the handle. If the key starts to feel stiff, do not force it; a stiff key is often the first sign that the cylinder or gearbox is wearing. Keep a spare key cut by a locksmith, and keep it somewhere safe rather than hidden near the door.",
         ],
       },
+      {
+        h: "A UPVC door that will not lock in cold weather",
+        p: [
+          "Cold weather shrinks UPVC frames a fraction, and a door that locked cleanly in summer can stop lining up with its keeps when the temperature drops. The handle needs more force, the key feels stiff, and the locking points miss by a few millimetres. Do not force the handle — forcing it can break the gearbox. Call 07984 547185 and tell us the door has stopped locking since the cold weather arrived.",
+          "The fix is usually an adjustment, not a new lock. The locksmith checks the hinges and the keeps, lines the door up with the frame again, and tests every locking point with you. If the gearbox or the cylinder has worn at the same time, that is replaced as well — but a door that only fails in the cold is usually a door out of line, not a lock that has failed.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -632,6 +668,14 @@ servicePages.push(
       {
         q: "Why does my UPVC door lock worse in hot weather?",
         a: "UPVC frames expand in heat, and a door that has expanded a few millimetres no longer lines up with the keeps on the frame, so the handle needs more force and the key feels stiff. Do not force the handle — forcing it can break the gearbox. Call 07984 547185 and tell us what the door is doing.",
+      },
+      {
+        q: "Why does my UPVC door lock worse in cold weather?",
+        a: "UPVC frames shrink a fraction in the cold, so a door that locked cleanly in summer no longer lines up with the keeps on the frame. The handle needs more force and the key feels stiff. Do not force the handle — forcing it can break the gearbox. Call 07984 547185 and tell us the door has stopped locking since the cold arrived.",
+      },
+      {
+        q: "Can a UPVC door lock be repaired if the handle spins?",
+        a: "Yes, in most cases. A handle that spins without engaging the lock usually means the handle itself or the gearbox behind it has worn. The locksmith checks the handle, the gearbox and the locking points, then repairs or replaces only the part that has failed. Call 07984 547185 and tell us what the handle is doing.",
       },
     ],
     related: [
@@ -708,6 +752,13 @@ servicePages.push(
           "When a BS3621 mortice lock is fitted, the night latch stays where it is unless it is worn too. The locksmith checks that the latch still catches cleanly and that the mortice bolt does not bind against the keep when the door is latched. A door with a new mortice lock and a tired night latch is a door half secured, so both locks are looked at in the same visit.",
         ],
       },
+      {
+        h: "Keeping the paperwork for your BS3621 lock",
+        p: [
+          "When a BS3621 lock is fitted, keep the receipt and the box the lock came in. The box carries the kitemark and the number 3621, and the receipt says what was fitted and when — the two together are the record your insurer may ask for if you make a claim. Ask to see the kitemark on the new lock before it goes in; it is stamped on the faceplate, and it stays visible on the edge of the door once the lock is fitted.",
+        ],
+        links: [L("/guides/bs3621-explained/", "BS3621 locks, explained")],
+      },
     ],
     faqs: [
       {
@@ -738,11 +789,20 @@ servicePages.push(
         q: "Will fitting a BS3621 lock damage my door?",
         a: "No. Fitting a mortice lock means cutting a pocket into the edge of the timber door, and the door is made for that — a mortice lock is designed to sit inside the door. If a mortice lock already sits there, the new lock often goes into the same pocket. The locksmith looks at your door first and explains the fitting before starting.",
       },
+      {
+        q: "What does 'British Standard locks' mean when an insurer asks for them?",
+        a: "It means the locks on the doors that give access to your home should meet British Standard 3621 — a five-lever mortice lock with a kitemark on the faceplate, on a timber door. Check your own policy, because the wording varies, and keep the receipt and the box from the fitting. Call 07984 547185 and the locksmith will tell you what is fitted on your door.",
+      },
+      {
+        q: "Does a BS3621 lock work on a back door as well as a front door?",
+        a: "Yes, where the back door is timber. A BS3621 mortice lock suits any timber door that gives access to the home — front door or back door — and many policies ask for the standard on both. UPVC and composite back doors use a multipoint lock instead. Call 07984 547185 and tell us what kind of back door you have.",
+      },
     ],
     related: [
       L("/lock-replacement-peckham/", "lock replacement in Peckham"),
       L("/lock-change-peckham/", "lock change in Peckham"),
       L("/security-system-installation-peckham/", "security system installation"),
+      L("/guides/bs3621-explained/", "BS3621 locks, explained"),
     ],
     crumbs: [
       L("/services/", "Services"),
@@ -893,6 +953,14 @@ servicePages.push(
           "Never label a key with your address. A key with an address on it is a key to a home, and a lost labelled key is a lock change waiting to happen. Label keys by the door they open — front, back, shed — and keep the labels short. If a key is lost and it carried your address, call 07984 547185 and tell us, so the lock can be changed.",
         ],
       },
+      {
+        h: "Key cutting for Elephant & Castle and Walworth",
+        p: [
+          "If you live around Elephant & Castle or Walworth and need spare keys cut, call 07984 547185 and tell us which keys you need copied and how many copies you want. The locksmith will explain what to bring, which key is the best one to copy from, and how each copy is tested before you leave with it.",
+          "Elephant & Castle and Walworth sit just north of Peckham, and the locksmith works across them from the Peckham base, along with Bermondsey and the rest of Southwark. A spare key for a flat near the Elephant, a set for a new tenant in Walworth, or a replacement for a key that is wearing thin — call 07984 547185 and say what you need.",
+        ],
+        links: [L("/areas/elephant-and-castle/", "locksmith in Elephant & Castle")],
+      },
     ],
     faqs: [
       {
@@ -918,6 +986,14 @@ servicePages.push(
       {
         q: "Can you cut a key if the original is bent?",
         a: "Bring the bent key in and the locksmith will look at it. If the key still turns the lock, a copy can usually be cut from it — though a copy made from a bent key carries the same bend. If the key is too worn or too bent to copy, the lock may need to be looked at, and the locksmith will tell you what is involved.",
+      },
+      {
+        q: "Can you cut keys for a home in Elephant & Castle?",
+        a: "Yes. Lucky Locks cuts keys for homes around Elephant & Castle, Walworth and Bermondsey, as well as Peckham itself. Call 07984 547185, tell us which keys you need copied and how many copies you want, and the locksmith will explain what to bring and how each copy is tested.",
+      },
+      {
+        q: "What kinds of keys can you copy in Peckham?",
+        a: "Most homes in Peckham use cylinder keys and mortice keys, and we copy those along with padlock keys, window lock keys and internal door keys. Bring the original key you want copied and tell the locksmith which door or lock it belongs to. Call 07984 547185 if you are unsure what kind of key you hold, and the locksmith will look at it.",
       },
     ],
     related: [
@@ -1458,6 +1534,13 @@ servicePages.push(
           "The back door deserves the same attention as the shopfront. Deliveries come through the back, staff come and go through it, and it is the door most often left unlocked during the day. A back door lock that works — and is used — matters as much as the lock on the front. Tell the locksmith about the back door and the stockroom door when you call, not just the shopfront.",
         ],
       },
+      {
+        h: "Shutter locks and shopfront security",
+        p: [
+          "A shop that closes with a shutter needs the shutter lock to work as well as the door lock. Shutter locks seize when they are not used, and a shutter that will not lock leaves the shopfront open overnight. Tell the locksmith what kind of shutter it is — a roller shutter, a grille, or a folding shutter — and whether the lock turns, sticks, or has stopped altogether.",
+          "The shopfront door matters just as much. A door that is opened and closed all day wears its lock faster than a front door at home, and a handle that drops or a key that needs a wiggle is the warning to call before the lock fails at closing time. The locksmith can work outside opening hours where the job allows it, so the shop stays open while the lock is put right.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -1483,6 +1566,14 @@ servicePages.push(
       {
         q: "Do you work on locks in shared commercial buildings?",
         a: "Yes. Many shops and offices in Peckham sit in buildings with a shared entrance, and the locksmith can work on the locks for your unit. The communal entrance may belong to the building's management, so say who is responsible for it when you call. Tell us which doors are yours and which are shared.",
+      },
+      {
+        q: "Can you repair a shutter lock on a shop in Peckham?",
+        a: "Yes. Shutter locks on shops in Peckham are repaired and replaced — roller shutters, grilles and folding shutters. Call 07984 547185, tell us what kind of shutter it is and what the lock is doing, and the locksmith will explain the work and the price on the call before any work starts.",
+      },
+      {
+        q: "Can you change the locks on all the doors of a shop at once?",
+        a: "Yes. The shopfront, the stockroom, the back door and the office can all have their locks changed in one visit, so the old keys stop working everywhere at the same time. Call 07984 547185, tell us how many doors the shop has, and the locksmith will plan the visit around your opening hours.",
       },
     ],
     related: [

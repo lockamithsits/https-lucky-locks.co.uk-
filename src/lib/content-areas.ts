@@ -158,6 +158,13 @@ export const areaPages: PageData[] = [
         ],
       },
       {
+        h: "Moving into a maisonette near Peckham Rye",
+        p: [
+          "A maisonette near Peckham Rye changes hands more often than a house, and every change of household leaves keys behind — with friends of the last tenant, with a letting agent, or with a contractor from the last repair. A lock change on moving day means only your keys open the door from then on, and spares can be cut at the same visit for everyone in the household.",
+          "The front door of a maisonette is usually a timber door with a mortice lock and a night latch, and the lock change covers that door first. The communal entrance belongs to the building, not to your flat, so it stays as it is. Say when you move in and which doors need new locks, and the locksmith fits the visit around your moving day.",
+        ],
+      },
+      {
         h: "Postcode districts SE15 and SE22",
         p: [
           "Peckham Rye falls across the SE15 and SE22 postcode districts — SE15 to the north, SE22 towards East Dulwich. No street address is published on this site. Customer postcodes are never published on this site.",
@@ -195,6 +202,14 @@ export const areaPages: PageData[] = [
       {
         q: "Do you cut spare keys for a maisonette near Goose Green?",
         a: "Yes. We cut spare keys for maisonettes and converted flats around Goose Green and the Common, usually on the same visit as a lock change or a repair. Tell us how many keys you need when you call, and bring the original if you have one. Call 07984 547185 to arrange it.",
+      },
+      {
+        q: "I have just moved into a maisonette near Peckham Rye — should I change the locks?",
+        a: "Yes. A maisonette changes hands often, and keys from earlier households may still be out there — with friends of the last tenant, a letting agent, or a contractor. Changing the locks on moving day means only your keys open the door. Call 07984 547185, tell us when you move in, and the locksmith will explain the work on the call.",
+      },
+      {
+        q: "Do you cover the streets around Goose Green?",
+        a: "Yes. Goose Green and the streets around it — the terraces between the Common and the Green — are covered from the Peckham base, along with Peckham Rye Park and the streets around the station. Call 07984 547185, tell us the street, and the locksmith comes to you.",
       },
     ],
     related: [
@@ -361,6 +376,14 @@ export const areaPages: PageData[] = [
         ],
       },
       {
+        h: "Locked out in Camberwell",
+        p: [
+          "Being locked out in Camberwell usually means standing outside a terrace on Camberwell Church Street or a converted flat off Denmark Hill, with the keys on the wrong side of the door. Call 07984 547185, tell us the street and what kind of door it is, and the locksmith comes to you from Peckham. The locksmith will ask for proof that the home is yours before the door is opened — ID, or a document with your name and the address on it.",
+          "If a child or pet is locked inside, call 999 first. The emergency services come first, and the locksmith follows. For anything else — a key snapped in the lock, a door that will not open, a lock that has stopped turning — call 07984 547185 and describe what the door is doing in your own words.",
+        ],
+        links: [L("/locked-out-peckham/", "locked out in Peckham"), L("/bs3621-locks-peckham/", "BS3621 locks")],
+      },
+      {
         h: "Postcode district SE5",
         p: [
           "Camberwell sits in the SE5 postcode district. No street address is published on this site. Customer postcodes are never published on this site.",
@@ -398,6 +421,14 @@ export const areaPages: PageData[] = [
       {
         q: "My key turns but the door will not open in Camberwell — what should I do?",
         a: "Call 07984 547185 and describe what the key and the handle are doing. Do not force the key, as a snapped key makes the job harder. Tell us the street and whether the door is timber or UPVC, and we will explain the next step and what the price covers on the call.",
+      },
+      {
+        q: "I am locked out in Camberwell — what do I need?",
+        a: "Call 07984 547185 and tell us the street in Camberwell and what kind of door it is. The locksmith will ask for proof that the home is yours — ID, or a document with your name and the address on it — before the door is opened. If a child or pet is locked inside, call 999 first, then call us.",
+      },
+      {
+        q: "Can you fit a BS3621 lock in Camberwell?",
+        a: "Yes. BS3621 locks are fitted on timber front doors in Camberwell, as in Peckham — five-lever mortice locks with a kitemark on the faceplate. Call 07984 547185, tell us about your front door, and the locksmith will explain the fitting and the price on the call before any work is agreed.",
       },
     ],
     related: [
